@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" class="font-sans overscroll-none">
+    <script>
+    window.addEventListener('load', () => {
+        document.querySelectorAll('.page-fade').forEach(el => {
+            el.classList.remove('opacity-0', 'translate-y-4');
+        });
+    });
+</script>
+
+<link href="./dist/output.css" rel="stylesheet">
+<head>
+    <link
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+  rel="stylesheet"
+/>
+<link rel="icon" type="image/png" href="homepagepics/logo.png">
+    <title>Kabr's Raid Journal</title>
+    <meta charset="utf-8">
+</head>
+
+<body style="background-image: url('originalpictures/dreamingcity.jpg')"
+    class="bg-cover bg-center bg-fixed min-h-screen flex flex-col">
+    
+    <header class="fixed top-0 left-0 w-full h-20 bg-gradient-to-br from-red-800 to-red-950">
+       <nav class="flex items-center h-20 w-auto text-white">
+            <div class="flex flex-1 items-center h-20 w-19">
+                <a href="index.html">
+                     <div class="flex items-center justify-center h-12 w-12 rounded-full bg-gradient-to-br from-slate-700 to-slate-900 ml-4">
+                        <img class="h-auto w-auto " src="homepagepics/logo.png" alt="Website Logo">
+                    </div>
+                </a>
+            </div>
+            <div class="flex-1 flex justify-center">
+                <a href="index.html" class=" text-3xl font-semibold">Kabr's Raid Journal
+                </a>
+            </div>
+            <a class="flex flex-1"></a>
+       </nav> 
+    
+    </header>
+
+ <div id="data" class="page-fade opacity-0 translate-y-4 transition-all duration-700 flex flex-col text-white bg-white/10 backdrop-blur-md rounded-xl w-[95%] h-5/6 mx-auto mt-32 p-10">
+<div id="name" class="w-full flex justify-center text-4xl font-bold">Kalli, the Corrupted</div>
+<img src="lastwishpics/kalli.avif" class="w-3/5 h-auto m-8 self-center">
+<div class="text-3xl font-semibold my-4">Room Layout:</div>
+<div class="flex flex-row gap-4 py-4 w-full">
+<div class="w-4/5">Six symbols float near the roof at the center of the room. Around the outskirts of the room there are a variety of plates, each with a corresponding symbol floating above. In the center of the room there is a shallow pit, where Kalli floats before the encounter begins. In this pit, (pictured above) there are two rows of doors lining the walls. Keep these doors in mind as they will later be used to avoid an instant-kill attack. When entering the room, look at the symbols in the center and attempt to find their matches in the plates on the outskirts to better familiarize yourself with the room.
+</div>
+<div class="w-1/5"><img src="lastwishpics/kallimap.png" class="w-auto h-auto self-center">
+</div>
+</div>
+    <p class="text-3xl font-semibold my-4">Mechanics:</p>
+    Players start the encounter by moving close to Kalli herself. After this, the players must go and stand on the six plates that correlate with the six symbols in the middle. Each plate is split into three sections, two of which will have Taken bombs on them.
+    <img src="lastwishpics/kalliplate.png" class="w-56 h-auto self-center">
+    The player must avoid these bombs, as they will periodically move, forcing the player to adjust. Once the player has stood on a plate for long enough, a Taken Knight will spawn. Once this is killed, the player's symbol will be taken away from the display in the middle. Once all symbols are complete, it is time to head to the damage phase.
+    <br><br>
+    When the pop-up "Kalli conceives an ontological weapon" appears in chat, the boss becomes damagable. Continue damage until the pop-up "Kalli prepares to wield her weapon." When this happens, six doors will open out of the ones in front of the team.
+    <img src="lastwishpics/kallidoors.png" class="w-auto h-auto self-center">
+    The best strategy here is to give each fireteam member a number the corresponds to their door, with 1 being at the top left and 6 being the bottom right (see above.) After the doors reopen, continue damage. After damage ends, a new set of symbols will be shown above for you to go clear. Repeat until dead.
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+        <script>
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.remove('opacity-0', 'translate-y-6');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+<footer class="flex px-10 pt-24 mt-auto w-full h-48 bg-gradient-to-b from-transparent from-0% to-slate-950 to-40% columns-2 justify-between text-white items-center">
+    <div>
+Bryce Bishop, 2026<br><a href="mailto:bbishop2@ashland.edu"><u>bbishop2@ashland.edu</u></a><br>Ashland University
+</div>
+<div class="flex gap-4"><a href="www.linkedin.com/in/bryce-bishop-82443829a"><img src="homepagepics/linkedin.png" class="h-10 w-10"></a><a href="https://profile.indeed.com/p/56bc7rm"><img src="homepagepics/indeed.png" class="h-10 w-auto"></a></div>
+</footer>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+

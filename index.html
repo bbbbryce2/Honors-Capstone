@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en" class="font-sans overscroll-none">
+    <script>
+    window.addEventListener('load', () => {
+        document.querySelectorAll('.page-fade').forEach(el => {
+            el.classList.remove('opacity-0', 'translate-y-4');
+        });
+    });
+</script>
+
+<link href="./dist/output.css" rel="stylesheet">
+<head>
+    <link
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+  rel="stylesheet"
+/>
+<link rel="icon" type="image/png" href="homepagepics/logo.png">
+    <title>Kabr's Raid Journal</title>
+    <meta charset="utf-8">
+</head>
+
+<body style="background-image: url('homepagepics/homepage.jpg')"
+    class="bg-cover bg-center bg-fixed min-h-screen flex flex-col">
+
+<header class="fixed top-0 left-0 w-full z-50 h-20 bg-gradient-to-br from-red-800 to-red-950">
+       <nav class="flex items-center h-20 w-auto text-white">
+            <div class="flex flex-1 items-center h-20 w-19">
+                <a href="index.html">
+                     <div class="flex items-center justify-center h-12 w-12 rounded-full bg-gradient-to-br from-slate-700 to-slate-900 ml-4">
+                        <img class="h-auto w-auto " src="homepagepics/logo.png" alt="Website Logo">
+                    </div>
+                </a>
+            </div>
+            <div class="flex-1 flex justify-center">
+                <a href="index.html" class=" text-3xl font-semibold">Kabr's Raid Journal
+                </a>
+            </div>
+            <a class="flex flex-1"></a>
+       </nav> 
+    
+    </header>
+
+    <!--info text-->
+        <div class="page-fade opacity-0 translate-y-4 transition-all duration-700 flex columns-2 justify-between items-center text-white bg-white/10 backdrop-blur-md rounded-xl w-5/6 h-auto mx-auto mt-32 p-10">
+            <div class="w-2/5 text-lg">Your moment of triumph awaits. This website, named after the legendary Titan Kabr, serves as an online encyclopedia of raid information. Click the links below to access different raid guides, including encounter mechanics, room layouts, and team composition strategies.</div>
+            <div class="w-2/5"><img src="homepagepics/pictures.png" class="h-auto w-auto"></div>
+        </div>
+
+        <div class="grid grid-cols-5 gap-16 w-[70%] h-auto my-40 mx-auto "> <!--make grid-->
+           <div class="reveal opacity-0 translate-y-6 transition-all duration-[1200ms] delay-[0ms]"> <!--start each grid item; need for transition-->
+<a href="lastwish.html" class="relative group transition-transform duration-300 hover:scale-105 ">
+    <div class="absolute inset-0 flex items-center justify-center 
+                    bg-black/50 opacity-0 group-hover:opacity-100 
+                    transition-opacity duration-300">
+            <span class="text-white text-center px-2 text-lg font-semibold">Last Wish</span>
+        </div>
+    <img class="w-auto h-auto border-solid border-4 border-red-800" src="homepagepics/lastwish.png"></a>
+</div>
+
+<div class="reveal opacity-0 translate-y-6 transition-all duration-[1200ms] delay-[150ms]">
+<a class="relative group transition-transform duration-300 hover:scale-105">
+    <div class="absolute inset-0 flex items-center justify-center 
+                    bg-black/50 opacity-0 group-hover:opacity-100 
+                    transition-opacity duration-300">
+            <span class="text-white text-center px-2 text-lg font-semibold">Garden of Salvation</span>
+        </div>
+    <img class="w-auto h-auto border-solid border-4 border-red-800" src="homepagepics/gardenofsalvation.png"></a>
+</div>
+
+<div class="reveal opacity-0 translate-y-6 transition-all duration-[1200ms] delay-[300ms]">
+<a class="relative group transition-transform duration-300 hover:scale-105">
+    <div class="absolute inset-0 flex items-center justify-center 
+                    bg-black/50 opacity-0 group-hover:opacity-100 
+                    transition-opacity duration-300">
+            <span class="text-white text-lg text-center px-2 font-semibold">Deep Stone Crypt</span>
+        </div>
+    <img class="w-auto h-auto border-solid border-4 border-red-800" src="homepagepics/dsc.png"></a>
+</div>
+<div class="reveal opacity-0 translate-y-6 transition-all duration-[1200ms] delay-[450ms]">
+<a class="relative group transition-transform duration-300 hover:scale-105">
+    <div class="absolute inset-0 flex items-center justify-center 
+                    bg-black/50 opacity-0 group-hover:opacity-100 
+                    transition-opacity duration-300">
+            <span class="text-white text-lg font-semibold">Vault of Glass</span>
+        </div>
+    <img class="w-auto h-auto border-solid border-4 border-red-800" src="homepagepics/vog.png"></a>
+</div>
+<div class="reveal opacity-0 translate-y-6 transition-all duration-[1200ms] delay-[600ms]">
+<a class="relative group transition-transform duration-300 hover:scale-105">
+    <div class="absolute inset-0 flex items-center justify-center 
+                    bg-black/50 opacity-0 group-hover:opacity-100 
+                    transition-opacity duration-300">
+            <span class="text-white text-center px-2 text-lg font-semibold">Vow of the Disciple</span>
+        </div>
+    <img class="w-auto h-auto border-solid border-4 border-red-800" src="homepagepics/vow.png"></a>
+</div>
+<div class="reveal opacity-0 translate-y-6 transition-all duration-[1200ms] delay-[750ms]">
+<a class="relative group transition-transform duration-300 hover:scale-105">
+    <div class="absolute inset-0 flex items-center justify-center 
+                    bg-black/50 opacity-0 group-hover:opacity-100 
+                    transition-opacity duration-300">
+            <span class="text-white text-center px-2 text-lg font-semibold">King's Fall</span>
+        </div>
+    <img class="w-auto h-auto border-solid border-4 border-red-800" src="homepagepics/kingsfall.png"></a>
+</div>
+<div class="reveal opacity-0 translate-y-6 transition-all duration-[1200ms] delay-[900ms]">
+<a class="relative group transition-transform duration-300 hover:scale-105">
+    <div class="absolute inset-0 flex items-center justify-center 
+                    bg-black/50 opacity-0 group-hover:opacity-100 
+                    transition-opacity duration-300">
+            <span class="text-white text-center px-2 text-lg font-semibold">Root of Nightmares</span>
+        </div>
+    <img class="w-auto h-auto border-solid border-4 border-red-800" src="homepagepics/ron.png"></a>
+</div>
+<div class="reveal opacity-0 translate-y-6 transition-all duration-[1200ms] delay-[1050ms]">
+<a class="relative group transition-transform duration-300 hover:scale-105">
+    <div class="absolute inset-0 flex items-center justify-center 
+                    bg-black/50 opacity-0 group-hover:opacity-100 
+                    transition-opacity duration-300">
+            <span class="text-white text-center px-2 text-lg font-semibold">Crota's End</span>
+        </div>
+    <img class="w-auto h-auto border-solid border-4 border-red-800" src="homepagepics/crotas.png"></a>
+</div>
+<div class="reveal opacity-0 translate-y-6 transition-all duration-[1200ms] delay-[1200ms]">
+<a class="relative group transition-transform duration-300 hover:scale-105">
+    <div class="absolute inset-0 flex items-center justify-center 
+                    bg-black/50 opacity-0 group-hover:opacity-100 
+                    transition-opacity duration-300">
+            <span class="text-white text-center px-2 text-lg font-semibold">Salvation's Edge</span>
+        </div>
+    <img class="w-auto h-auto border-solid border-4 border-red-800" src="homepagepics/salvations.png"></a>
+</div>
+<div class="reveal opacity-0 translate-y-6 transition-all duration-[1200ms] delay-[1350ms]">
+<a class="relative group transition-transform duration-300 hover:scale-105">
+    <div class="absolute inset-0 flex items-center justify-center 
+                    bg-black/50 opacity-0 group-hover:opacity-100 
+                    transition-opacity duration-300">
+            <span class="text-white text-center px-2 text-lg font-semibold">Desert Perpetual</span>
+        </div>
+    <img class="w-auto h-auto border-solid border-4 border-red-800" src="homepagepics/desert.png"></a>
+</div>
+        </div>
+        <script>
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.remove('opacity-0', 'translate-y-6');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+<footer class="flex px-10 pt-24 mt-auto w-full h-48 bg-gradient-to-b from-transparent from-0% to-slate-950 to-40% columns-2 justify-between text-white items-center">
+    <div>
+Bryce Bishop, 2026<br><a href="mailto:bbishop2@ashland.edu"><u>bbishop2@ashland.edu</u></a><br>Ashland University
+</div>
+<div class="flex gap-4"><a href="www.linkedin.com/in/bryce-bishop-82443829a"><img src="homepagepics/linkedin.png" class="h-10 w-10"></a><a href="https://profile.indeed.com/p/56bc7rm"><img src="homepagepics/indeed.png" class="h-10 w-auto"></a></div>
+</footer>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+

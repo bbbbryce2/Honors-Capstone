@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" class="font-sans overscroll-none">
+    <script>
+    window.addEventListener('load', () => {
+        document.querySelectorAll('.page-fade').forEach(el => {
+            el.classList.remove('opacity-0', 'translate-y-4');
+        });
+    });
+</script>
+
+<link href="./dist/output.css" rel="stylesheet">
+<head>
+    <link
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+  rel="stylesheet"
+/>
+<link rel="icon" type="image/png" href="homepagepics/logo.png">
+    <title>Kabr's Raid Journal</title>
+    <meta charset="utf-8">
+</head>
+
+<body style="background-image: url('originalpictures/dreamingcity.jpg')"
+    class="bg-cover bg-center bg-fixed min-h-screen flex flex-col">
+    
+    <header class="fixed top-0 left-0 w-full h-20 bg-gradient-to-br from-red-800 to-red-950">
+       <nav class="flex items-center h-20 w-auto text-white">
+            <div class="flex flex-1 items-center h-20 w-19">
+                <a href="index.html">
+                     <div class="flex items-center justify-center h-12 w-12 rounded-full bg-gradient-to-br from-slate-700 to-slate-900 ml-4">
+                        <img class="h-auto w-auto " src="homepagepics/logo.png" alt="Website Logo">
+                    </div>
+                </a>
+            </div>
+            <div class="flex-1 flex justify-center">
+                <a href="index.html" class=" text-3xl font-semibold">Kabr's Raid Journal
+                </a>
+            </div>
+            <a class="flex flex-1"></a>
+       </nav> 
+    
+    </header>
+
+ <div id="data" class="page-fade opacity-0 translate-y-4 transition-all duration-700 flex flex-col text-white bg-white/10 backdrop-blur-md rounded-xl w-[95%] h-5/6 mx-auto mt-32 p-10">
+<div id="name" class="w-full flex justify-center text-4xl font-bold">Shuro Chi, the Corrupted</div>
+<img src="lastwishpics/shuro2.webp" class="w-1/4 h-auto m-8 self-center">
+<div class="text-3xl font-semibold my-4">Room Layout:</div>
+This encounter's layout is a very straightforward walkway. There are three of these throughout the encounter, each one on a higher level than the last and accessed by completing the puzzle room at the end of the previous walkway.
+<br>
+<p class="text-3xl font-semibold my-4">Mechanics:</p>
+<p class="text-xlg font-semibold my-2">Chase:</p>
+Shuro will move down the hallway, spawning enemies to block the fireteam. The team must ensure all enemies are killed before Shuro will move again. Shuro will eventually move to one of the shrines placed along the path, and three crystals will spawn on the plates surrounding her. One guardian each must pick up these crystals and jump on their plate, shooting their crystal at the guardian to their right.
+ <img src="lastwishpics/shuroplates.png" class="w-auto h-auto self-center">
+Guardians should coordinate when they step on the plates as these plates will deal damage over time. After the guardians have created a triangle with the beams Shuro's shield will dissapear, allowing for damage. After her health gate is reached, she will begin moving again. Note that Shuro has a much higher headshot multiplier than other bosses, making precision weapons often the best method of doing damage.
+<p class="text-xlg font-semibold my-2">Puzzle:</p>
+After damaging Shuro twice on one level, guardians will enter the puzzle room. In this room there is a display of a symbol on each wall, though only one will be active. The symbol shown is sliced into a three by three grid, with four of the pieces blank. These sections are connected to the nine buttons on the floor.
+<div class="flex w-full justify-evenly">
+<img src="lastwishpics/symboldivision.png" class="w-auto h-64">
+<img src="lastwishpics/buttondivision.png" class="w-auto h-64">
+</div>
+Please note that the buttons orient themselves to each symbol, meaning that the layout rotates to match the wall. Four of the sections will be blanked out, as shown below.
+<img src="lastwishpics/cutsymbol.png" class="w-64 h-64 self-center">
+This particular symbol shows that buttons 3, 4, 6, and 8 need to be activated. By stepping on the correct buttons the sections of the symbol will reactivate. Guardians should coordinate jumping on as standing on these buttons deals damage over time, similar to the ones from before. However, if a guardian steps on a plate and then jumps off for any reason, they cannot step on the same plate again. To coordinate your team, give each of the four plate guardians a number 1-4, representing what section is theirs from top to bottom, left to right.
+<img src="lastwishpics/cutsymbolnumbered.png" class="w-64 h-64 self-center">
+If a guardian either has to jump off of a plate for some reason or their plate turns red, meaning they have already used it before during the puzzle section, rotate each number to the next spot, with 4 going to 1, 1 going to 2, and so on.
+<img src="lastwishpics/cutsymbolrenumbered.png" class="w-64 h-64 self-center">
+If you need to rotate more than two times on one symbol, switch in the other two guardians on the fireteam for any of the two numbers to increase the chance of success. Once one symbol is done, turn to the next one and repeat. Once all three are completed, platforms will swing down from above letting you go to the next walkway. Repeat all processes until the boss is dead.
+</div>
+
+
+
+
+
+
+        <script>
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.remove('opacity-0', 'translate-y-6');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+<footer class="flex px-10 pt-24 mt-auto w-full h-48 bg-gradient-to-b from-transparent from-0% to-slate-950 to-40% columns-2 justify-between text-white items-center">
+    <div>
+Bryce Bishop, 2026<br><a href="mailto:bbishop2@ashland.edu"><u>bbishop2@ashland.edu</u></a><br>Ashland University
+</div>
+<div class="flex gap-4"><a href="www.linkedin.com/in/bryce-bishop-82443829a"><img src="homepagepics/linkedin.png" class="h-10 w-10"></a><a href="https://profile.indeed.com/p/56bc7rm"><img src="homepagepics/indeed.png" class="h-10 w-auto"></a></div>
+</footer>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
