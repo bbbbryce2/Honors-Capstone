@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" class="font-sans overscroll-none">
+    <script>
+    window.addEventListener('load', () => {
+        document.querySelectorAll('.page-fade').forEach(el => {
+            el.classList.remove('opacity-0', 'translate-y-4');
+        });
+    });
+</script>
+
+<link href="./dist/output.css" rel="stylesheet">
+<head>
+    <link
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+  rel="stylesheet"
+/>
+<link rel="icon" type="image/png" href="homepagepics/logo.png">
+    <title>Kabr's Raid Journal</title>
+    <meta charset="utf-8">
+</head>
+
+<body style="background-image: url('originalpictures/dreamingcity.jpg')"
+    class="bg-cover bg-center bg-fixed min-h-screen flex flex-col">
+    
+    <header class="fixed top-0 left-0 w-full h-20 bg-gradient-to-br from-red-800 to-red-950">
+       <nav class="flex items-center h-20 w-auto text-white">
+            <div class="flex flex-1 items-center h-20 w-19">
+                <a href="index.html">
+                     <div class="flex items-center justify-center h-12 w-12 rounded-full bg-gradient-to-br from-slate-700 to-slate-900 ml-4">
+                        <img class="h-auto w-auto " src="homepagepics/logo.png" alt="Website Logo">
+                    </div>
+                </a>
+            </div>
+            <div class="flex-1 flex justify-center">
+                <a href="index.html" class=" text-3xl font-semibold">Kabr's Raid Journal
+                </a>
+            </div>
+            <a class="flex flex-1"></a>
+       </nav> 
+    
+    </header>
+
+ <div id="data" class="page-fade opacity-0 translate-y-4 transition-all duration-700 flex flex-col text-white bg-white/10 backdrop-blur-md rounded-xl w-[95%] h-5/6 mx-auto mt-32 p-10">
+<div id="name" class="w-full flex justify-center text-4xl font-bold">The Queenswalk</div>
+<img src="lastwishpics/queenswalkbig.jpg" class="w-3/5 h-auto m-8 self-center">
+<div class="text-3xl font-semibold my-4">Room Layout:</div>
+Queenswalk is made up of two areas, the Queenswalk itself and Riven's Heart. The Queenswalk consists of a path through a couple of hallways and rooms backtracking through already used areas. A map for Queenswalk is shown below.
+<img src="lastwishpics/queensmap.png" class="py-4 w-auto h-auto self-center justify-self-center">
+<div class="text-3xl font-semibold my-4">Mechanics:</div>
+The goal of this encounter is to deliver Riven's heart to a shrine to cleanse it. Only one player at a time will have the ability to pick up Riven's heart, denoted by the Fate's Chosen buff. Each player can only hold the heart for a certain amount of time as their Fate's Chosen counts down. This person holds the heart and follows the path, avoiding obstacles while the rest of the team kills enemies. The heart will also emit a glowing aura, protecting those inside from the Creeping Darkness debuff. This will slowly kill those outside of the aura, so stay close to the heart carrier. While this is going on, the heart carrier should be counting down their timer of the Fate's Chosen buff for the fireteam.
+<br><br>
+Once the Fate's Chosen buff reaches zero, other players should step away from the heart as it will perform a small explosion, taking anyone within its radius into a separate room. Within this room players will have the ability to extend the buff timer for those carrying the heart. After a short delay, Taken Strength will begin to appear in the room. There will be one Taken Strength for each person in this area. Collecting all of the Taken Strength will extend the Fate's Chosen timer for the current carrier. Coordinate this by having the first payer teleported into the heart always collect their strength last, while all other players collect theirs as soon as they see one. The player waiting should wait for the carrier to be almost out of time before extending to be more efficient.
+<br><br>The path consists of climbing out of Riven's mouth and back into the room where you began the last encounter. You will head through the door at the far side of the room, following the hallway until you reach a room with a destroyed floor and parkour, which on the map is designated in dark purple. After crossing this you will enter into the Vault Mechanism room from earlier in the raid. One of the three doors will be open, and you need to use the tunnels in the walls to reach the Stairs room. Note that you have to take the long way around the tunnels, as shown with the red and green arrows. Once you enter Stairs, drop down the hole and walk up the last set of stairs towards the shrine. You will be able to dunk the ball at the top of this shrine to finish the encounter.
+</div>
+
+
+
+
+
+
+        <script>
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.remove('opacity-0', 'translate-y-6');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+<footer class="flex px-10 pt-24 mt-auto w-full h-48 bg-gradient-to-b from-transparent from-0% to-slate-950 to-40% columns-2 justify-between text-white items-center">
+    <div>
+Bryce Bishop, 2026<br><a href="mailto:bbishop2@ashland.edu"><u>bbishop2@ashland.edu</u></a><br>Ashland University
+</div>
+<div class="flex gap-4"><a href="www.linkedin.com/in/bryce-bishop-82443829a"><img src="homepagepics/linkedin.png" class="h-10 w-10"></a><a href="https://profile.indeed.com/p/56bc7rm"><img src="homepagepics/indeed.png" class="h-10 w-auto"></a></div>
+</footer>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
