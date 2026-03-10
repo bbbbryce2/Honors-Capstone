@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" class="font-sans overscroll-none">
+    <script>
+    window.addEventListener('load', () => {
+        document.querySelectorAll('.page-fade').forEach(el => {
+            el.classList.remove('opacity-0', 'translate-y-4');
+        });
+    });
+</script>
+
+<link href="./dist/output.css" rel="stylesheet">
+<head>
+    <link
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+  rel="stylesheet"
+/>
+<link rel="icon" type="image/png" href="homepagepics/logo.png">
+    <title>Kabr's Raid Journal</title>
+    <meta charset="utf-8">
+</head>
+
+<body style="background-image: url('gardenpics/gardenbackground.jpg')"
+    class="bg-cover bg-center bg-fixed min-h-screen flex flex-col">
+    
+    <header class="fixed top-0 left-0 w-full h-20 bg-gradient-to-br from-red-800 to-red-950">
+       <nav class="flex items-center h-20 w-auto text-white">
+            <div class="flex flex-1 items-center h-20 w-19">
+                <a href="index.html">
+                     <div class="flex items-center justify-center h-12 w-12 rounded-full bg-gradient-to-br from-slate-700 to-slate-900 ml-4">
+                        <img class="h-auto w-auto " src="homepagepics/logo.png" alt="Website Logo">
+                    </div>
+                </a>
+            </div>
+            <div class="flex-1 flex justify-center">
+                <a href="index.html" class=" text-3xl font-semibold">Kabr's Raid Journal
+                </a>
+            </div>
+            <a class="flex flex-1"></a>
+       </nav> 
+    
+    </header>
+
+ <div id="data" class="page-fade opacity-0 translate-y-4 transition-all duration-700 flex flex-col text-white bg-white/10 backdrop-blur-md rounded-xl w-[95%] h-5/6 mx-auto mt-32 p-10">
+<div id="name" class="w-full flex justify-center text-4xl font-bold">Consecrated Mind, Sol Inherent</div>
+<img src="gardenpics/consecrated.jpg" class="w-3/5 h-auto m-8 self-center">
+<p class="text-3xl font-semibold my-4">Room Layout:</p>
+<p>This uses the same room layout as the previous encounter. It is laid out in a square shape with pathways making up the perimeter of the square. There are pathways running from the diagonals to a pavilion at the center of the square. There are also shorter pathways running from the center that split the longer ones that run to the perimeter. There are five pillars, one on each corner of the square and one in the center. A map of the room is shown below.</p>
+<img src="gardenpics/consecratedmap.png" class="w-1/4 h-auto m-8 self-center">
+<p class="text-3xl font-semibold my-4">Mechanics:</p>
+<p>
+To start this encounter complete the tether from the cube to the pillar in the middle. The boss will teleport away and enemies will begin spawning. At this point split into two teams, titled runners and defenders (AKA Gambit team.) The runners will follow the boss as it runs away down one of the shorter passageways. The boss will then stop and create a Voltaic Overflow on the ground. One player should pick up the overflow while the other two take positions on their right and left. The boss's face will then split into three sections with two eyes on each, one eye near the middle, or inner, while the other is near the edge, or outer. The outside players will see both eyes lit up on the left and right sections of the boss's face, but the player in the middle will only see one of the eyes lit up.
+<p>PICTURE OF BOSS FACE</p>
+This player calls out whether it is inner or outer and all three players shoot their inner or outer eye at the same time. This will free the middle player and the boss will begin moving again. Repeat this three times for each member on the running team. This should give the Gambit team enough time, but if not, a player from the Gambit team can swap onto the runner team to assist.
+<br><br>
+The Gambit team will stay in the middle and clear enemies. One of the four outer pillars will shoot a beam into the sky, and the Gambit team should take note of this pillar as it is the pillar they need to charge up. Minotaurs will begin to spawn on the four pathways that connect to the outer pillars. Killing these Minotaurs will drop motes. Let a single player collect ten of these motes and then head for the glowing pillar to dunk their motes, and by dunking them they will receive Enlightenment. This will let them clear the shields off of the immune enemies that are spawning. Once a player leaves with ten motes the next player can focus on collecting them. This will start a rotation of one player waiting at middle clearing normal enemies, one player killing Minotaurs to collect motes, and another defending the pillar until a player comes to swap with them. Keep this up until the pillar is filled with thirty motes to begin the damage phase.
+<br><br>
+Once all motes are deposited the boss will be drawn to the activated pillar. All players should converge on the pillar and prepare for damage. Note that damaging this boss is done while moving, so a Well of Radiance will not be useful. The boss will first reveal its many eyes. Breaking each one of them will reveal the boss's white damage spot. Once this is revealed the boss will begin retreating back to the middle. Follow the boss and deal as much damage as possible before it reaches the center pillar and closes. Once this happens, the cycle begins again and the teams should resume their prior roles.
+<br><br>
+Note that this boss takes very high crit damage, so Linear Fusion Rifles and Snipers are popular choices. Also keep in mind that the distance that you follow the boss will affect your potential damage. Get too close to the boss while it is running away and it will kill you, but fall too far behind and its face will close, ending damage early. Repeat until dead.</p>
+</div>
+
+
+
+
+
+
+        <script>
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.remove('opacity-0', 'translate-y-6');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+<footer class="flex px-10 pt-24 mt-auto w-full h-48 bg-gradient-to-b from-transparent from-0% to-slate-950 to-40% columns-2 justify-between text-white items-center">
+    <div>
+Bryce Bishop, 2026<br><a href="mailto:bbishop2@ashland.edu"><u>bbishop2@ashland.edu</u></a><br>Ashland University
+</div>
+<div class="flex gap-4"><a href="www.linkedin.com/in/bryce-bishop-82443829a"><img src="homepagepics/linkedin.png" class="h-10 w-10"></a><a href="https://profile.indeed.com/p/56bc7rm"><img src="homepagepics/indeed.png" class="h-10 w-auto"></a></div>
+</footer>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+

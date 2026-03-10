@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" class="font-sans overscroll-none">
+    <script>
+    window.addEventListener('load', () => {
+        document.querySelectorAll('.page-fade').forEach(el => {
+            el.classList.remove('opacity-0', 'translate-y-4');
+        });
+    });
+</script>
+
+<link href="./dist/output.css" rel="stylesheet">
+<head>
+    <link
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+  rel="stylesheet"
+/>
+<link rel="icon" type="image/png" href="homepagepics/logo.png">
+    <title>Kabr's Raid Journal</title>
+    <meta charset="utf-8">
+</head>
+
+<body style="background-image: url('gardenpics/gardenbackground.jpg')"
+    class="bg-cover bg-center bg-fixed min-h-screen flex flex-col">
+    
+    <header class="fixed top-0 left-0 w-full h-20 bg-gradient-to-br from-red-800 to-red-950">
+       <nav class="flex items-center h-20 w-auto text-white">
+            <div class="flex flex-1 items-center h-20 w-19">
+                <a href="index.html">
+                     <div class="flex items-center justify-center h-12 w-12 rounded-full bg-gradient-to-br from-slate-700 to-slate-900 ml-4">
+                        <img class="h-auto w-auto " src="homepagepics/logo.png" alt="Website Logo">
+                    </div>
+                </a>
+            </div>
+            <div class="flex-1 flex justify-center">
+                <a href="index.html" class=" text-3xl font-semibold">Kabr's Raid Journal
+                </a>
+            </div>
+            <a class="flex flex-1"></a>
+       </nav> 
+    
+    </header>
+
+ <div id="data" class="page-fade opacity-0 translate-y-4 transition-all duration-700 flex flex-col text-white bg-white/10 backdrop-blur-md rounded-xl w-[95%] h-5/6 mx-auto mt-32 p-10">
+<div id="name" class="w-full flex justify-center text-4xl font-bold">Sanctified Mind, Sol Inherent</div>
+<img src="gardenpics/sanctified.jpg" class="w-3/5 h-auto m-8 self-center">
+<p class="text-3xl font-semibold my-4">Room Layout:</p>
+<p>The main boss area consists of a small arc of stone surrounded by Vex Radiolaria that will damage you if you step on it. There are also two small arenas outside of this main area that can be reached through portals. There are multiple pillar locations that run the length of the arc but only two will be active, one blue pillar on the left and one red pillar on the right. There are also multiple tether end points scattered around the arc.</p>
+<p class="text-3xl font-semibold my-4">Mechanics:</p>
+<p>Begin the encounter by shooting the boss floating in front of you. After the encounter starts the boss will begin attacking and enemies will spawn, including Cyclopes that spawn further away and snipe your team from afar. Clear these enemies and split your team into two groups of three, one for the blue side and one for the red side. The goal of this encounter is to fill up both the blue and red pillars with motes, just as the Gambit team filled up the marked pillar in the previous encounter. To do this, players will need to teleport to the other small arenas to collect motes.
+    <br><br>
+    After a short wait two bright red lights will appear on the boss, one on the left knee and one on the right shoulder. Each team shoots their side's light to create the portal on the ground that a Guardian can enter to begin collecting motes. Motes drop from every enemy in the mote arenas, but there will only be one wave of enemies, so make sure each player picks up as many motes as they can, to a max of ten. Once you have ten motes or have collected all you can and have no enemies left, have your team shoot their light again to bring you back and make a new portal. Dunking these motes will, as before, give Enlightened. This lets the player break the shields of the immune enemies.
+    <br><br>
+    Just as in the last encounter, players rotate roles of collecting motes and clearing enemies until each pillar has thirty motes. While this is happening, the boss will delete certain sections of the arena. These will become highlighted in red before shortly being deleted. If someone is standing on a section when it is deleted they will die. Though it is possible to ignore these missing sections at first the team will begin to run out of safe space to walk on and will need to focus on repairing the floor. This is done by shooting the tether start point above a pillar and directing it to the tether end point next to the deleted section. By having the two players defending the pillar take a quick break to repair the floor once or twice a cycle, the arena will remain easy to navigate for players.
+    <br><br>
+    Once both pillars are full the boss will float into the air and a large tether endpoint will appear in the arena. To damage the boss, connect the matching tether (blue or red) to the large endpoint. An example of the blue tether is shown below.
+</p>
+<img src="gardenpics/bosstether.jpg" class="w-1/4 h-auto m-8 self-center">
+<p>Connect to this tether to begin the damage phase. During the damage phase a tether of the opposite color will appear, giving your team the option to extend the damage phase by connecting this tether. This truly is an optional choice, as the complexity of connecting a tether takes away a lot of potential damage, so only choose this if you feel confident in your team's tether making abilities. Once damage ends, repeat the process until dead.
+    <br><br>
+    Loadouts should be damage focused, with whatever ranged damage strategy is best at the current moment. Arc damage resist is popular to reduce damage from the Radiolaria floor. The only specific requirement to keep in mind is to ensure you have weapons long-ranged enough to take out the sniper Cyclopes.
+</p>
+</div>
+
+
+
+
+
+
+        <script>
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.remove('opacity-0', 'translate-y-6');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+<footer class="flex px-10 pt-24 mt-auto w-full h-48 bg-gradient-to-b from-transparent from-0% to-slate-950 to-40% columns-2 justify-between text-white items-center">
+    <div>
+Bryce Bishop, 2026<br><a href="mailto:bbishop2@ashland.edu"><u>bbishop2@ashland.edu</u></a><br>Ashland University
+</div>
+<div class="flex gap-4"><a href="www.linkedin.com/in/bryce-bishop-82443829a"><img src="homepagepics/linkedin.png" class="h-10 w-10"></a><a href="https://profile.indeed.com/p/56bc7rm"><img src="homepagepics/indeed.png" class="h-10 w-auto"></a></div>
+</footer>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
