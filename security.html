@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" class="font-sans overscroll-none">
+    <script>
+    window.addEventListener('load', () => {
+        document.querySelectorAll('.page-fade').forEach(el => {
+            el.classList.remove('opacity-0', 'translate-y-4');
+        });
+    });
+</script>
+
+<link href="./dist/output.css" rel="stylesheet">
+<head>
+    <link
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+  rel="stylesheet"
+/>
+<link rel="icon" type="image/png" href="homepagepics/logo.png">
+    <title>Kabr's Raid Journal</title>
+    <meta charset="utf-8">
+</head>
+
+<body style="background-image: url('dscpics/background.jpg')"
+    class="bg-cover bg-center bg-fixed min-h-screen flex flex-col">
+    
+    <header class="fixed top-0 left-0 w-full h-20 bg-gradient-to-br from-red-800 to-red-950">
+       <nav class="flex items-center h-20 w-auto text-white">
+            <div class="flex flex-1 items-center h-20 w-19">
+                <a href="index.html">
+                     <div class="flex items-center justify-center h-12 w-12 rounded-full bg-gradient-to-br from-slate-700 to-slate-900 ml-4">
+                        <img class="h-auto w-auto " src="homepagepics/logo.png" alt="Website Logo">
+                    </div>
+                </a>
+            </div>
+            <div class="flex-1 flex justify-center">
+                <a href="index.html" class=" text-3xl font-semibold">Kabr's Raid Journal
+                </a>
+            </div>
+            <a class="flex flex-1"></a>
+       </nav> 
+    
+    </header>
+
+ <div id="data" class="page-fade opacity-0 translate-y-4 transition-all duration-700 flex flex-col text-white bg-white/10 backdrop-blur-md rounded-xl w-[95%] h-5/6 mx-auto mt-32 p-10">
+<div id="name" class="w-full flex justify-center text-4xl font-bold">Crypt Security</div>
+<img src="dscpics/security.avif" class="w-3/5 h-auto m-8 self-center">
+<p class="text-3xl font-semibold my-4">Room Layout:</p>
+<p>Crypt Security takes place in a room with two sides, labeled Light and Dark for obvious reasons. A wall separates these rooms, and in the center of the wall stands a pillar with six power cores, three visible from each side. Doors on the far side of the rooms can be opened to reveal a pathway down to the lower floor. There are glass panels on the floor of the upper floor that allow players to look down into the lower floor and see interactable panels. There are five panels on each side, shown on the map below.</p>
+<img src="dscpics/securitymap.png" class="self-center w-96 h-auto my-4">
+<p class="text-3xl font-semibold my-4">Mechanics:</p>
+<p>Before the encounter split your team into a team of three, a team of two, and a solo person. The team of three will take one side of the room (light/dark) and the other three the other side. Make sure the two players are some of your best damage dealers, as they will have to do similar amounts of DPS (damage per second) as the team of three. The solo player will be the operator player, and they can begin the encounter by picking up their Operator buff from the terminal.
+    <br><br>
+    Once the encounter begins, the Operator should head to the lower level. This is done by going to the pair of doors on the far side of the room and opening them, then opening the door pointing inwards to get to the basement. Once in the basement, they will wait for the callouts from the Scanner players up top.
+    <br><br>
+    Players on the top should keep killing enemies until the Scanner Vandal spawns. Kill this Vandal and have a Scanner player pick up its augment. The Scanner must now look through the glass panels on the floor of their room and call out which panels are glowing. These are the panels that the Operator must shoot. There will be two panels on dark, and two on light. If the door between both rooms is open the original Scanner can just walk into the other room to check the panels there as well, but if the door is closed then you can transfer Scanner to the other room using the terminals.
+    <br><br>
+    You will note there are no names given to the panels on the map. This is because there are so many different ways to call them out that no one specific way is most common. You can call them out in whatever way you desire, but here is a backup method if you aren't sure:
+    <br><br>
+    Stand near the power cores at the center of the room and look outward. Label the panels from left to right counting up. If two panels are right next to each other, one will be on a wall and another on a pillar, so these can share a number and you can put "wall" or "pillar" after their name. Also, put L in front of Light Room callouts and D in front of Dark room callouts. For example, a valid callout would be L1 Pillar, L3, D2, D4 Wall. (L1 and D4 are the groups of two panels right next to each other.)
+    <br><br>
+    Once all four panels are shot an alarm will go off and the power cores will be revealed. The goal is to destroy all six of them, but this must be done in the correct order. First, the Operator in the basement should head back to the terminal near where they entered and they should deposit their Operator. This should then be picked up by a player up above. Then, Scanner should be put into the terminal and picked up by the Operator down below. On the pillar next to the downstairs terminal there will be six fuses, three on the light side and three on the dark.
+</p>
+<img src="dscpics/fuses.jpg" class="self-center w-auto h-48 my-4">
+<p>When Scanner is held, one of the fuses will glow yelllow, and this is the fuse that should be destroyed next. Call out the room first (light/dark) and then the position, eg. "Light Right." It is suggested to put a sword on for this to make it even easier to see. When the Operator calls out a core, the players in that side of the room should all focus their damage on it. Once one side has destroyed all of their cores the players can run over to the other to help.
+    <br><br>
+    You will most likely get all of the cores in one phase, but if not, the player in the basement will be killed as the room catches on fire. The new operator will need to open the doors to revive them, then take them back upstairs. A new Scanner buff will come from a new Scanner Vandal, and the whole process will need repeated. Once all cores are destroyed, the encounter is over.
+    <br><br>
+    Damage should be done with high DPS weapons that don't require critical hits, such as rocket pulses and machine guns. Xenophage is a popular choice, even when it isn't performing well (read: has been nerfed.) Well of Radiance and Golden Gun can also increase damage. 
+</p>
+</div>
+
+
+
+
+
+
+        <script>
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.remove('opacity-0', 'translate-y-6');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+<footer class="flex px-10 pt-24 mt-auto w-full h-48 bg-gradient-to-b from-transparent from-0% to-slate-950 to-40% columns-2 justify-between text-white items-center">
+    <div>
+Bryce Bishop, 2026<br><a href="mailto:bbishop2@ashland.edu"><u>bbishop2@ashland.edu</u></a><br>Ashland University
+</div>
+<div class="flex gap-4"><a href="www.linkedin.com/in/bryce-bishop-82443829a"><img src="homepagepics/linkedin.png" class="h-10 w-10"></a><a href="https://profile.indeed.com/p/56bc7rm"><img src="homepagepics/indeed.png" class="h-10 w-auto"></a></div>
+</footer>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
