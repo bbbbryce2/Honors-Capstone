@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en" class="font-sans overscroll-none">
+    <script>
+    window.addEventListener('load', () => {
+        document.querySelectorAll('.page-fade').forEach(el => {
+            el.classList.remove('opacity-0', 'translate-y-4');
+        });
+    });
+</script>
+
+<link href="./dist/output.css" rel="stylesheet">
+<head>
+    <link
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+  rel="stylesheet"
+/>
+<link rel="icon" type="image/png" href="homepagepics/logo.png">
+    <title>Kabr's Raid Journal</title>
+    <meta charset="utf-8">
+</head>
+
+<body style="background-image: url('vogpics/background.jpg')"
+    class="bg-cover bg-center bg-fixed min-h-screen flex flex-col">
+    
+    <header class="fixed top-0 left-0 w-full h-20 bg-gradient-to-br from-red-800 to-red-950">
+       <nav class="flex items-center h-20 w-auto text-white">
+            <div class="flex flex-1 items-center h-20 w-19">
+                <a href="index.html">
+                     <div class="flex items-center justify-center h-12 w-12 rounded-full bg-gradient-to-br from-slate-700 to-slate-900 ml-4">
+                        <img class="h-auto w-auto " src="homepagepics/logo.png" alt="Website Logo">
+                    </div>
+                </a>
+            </div>
+            <div class="flex-1 flex justify-center">
+                <a href="index.html" class=" text-3xl font-semibold">Kabr's Raid Journal
+                </a>
+            </div>
+            <a class="flex flex-1"></a>
+       </nav> 
+    
+    </header>
+
+ <div id="data" class="page-fade opacity-0 translate-y-4 transition-all duration-700 flex flex-col text-white bg-white/10 backdrop-blur-md rounded-xl w-[95%] h-5/6 mx-auto mt-32 p-10">
+<div id="name" class="w-full flex justify-center text-4xl font-bold">The Oracles</div>
+<img src="vogpics/oracles.jpg" class="w-3/5 h-auto m-8 self-center">
+<p class="text-3xl font-semibold my-4">Room Layout:</p>
+<p>Oracles takes place in Templar's Well, a small room with a well of light in the center. Around the room there are seven Oracle spawn points shown below.</p>
+<p class="text-3xl font-semibold my-4">Mechanics:</p>
+<p>The Oracles encounter is, in essence, a call and respond puzzle. A sequence of Oracles will be relayed to your team two times, and then you must destroy them in the order they spawned. There will first be three Oracles, and then each following round another Oracle will be added to the sequence until all seven are used. Once all seven are destroyed, the encounter is complete. If you hit the wrong Oracle all players will become Marked for Negation and, after cleansing your team of the buff, you will need to do that sequence of Oracles again.</p>
+<div class="relative w-full max-w-[600px] mx-auto my-8">
+    <img src="vogpics/oraclemap.png" class="w-full h-auto">
+
+    <!-- Buttons -->
+    <button onclick="l3.play()" class="absolute top-[25%] left-[28%] w-9 h-9 bg-sky-400 text-white p-1">
+        L3
+    </button>
+    <button onclick="l2.play()" class="absolute top-[55%] left-[15%] w-9 h-9 bg-sky-400 text-white p-1">
+        L2
+    </button>
+    <button onclick="l1.play()" class="absolute top-[65%] left-[25%] w-9 h-9 bg-sky-400 text-white p-1">
+        L1
+    </button>
+    <button onclick="l3.play()" class="absolute top-[25%] left-[28%] w-9 h-9 bg-sky-400 text-white p-1">
+        L3
+    </button>
+    <button onclick="r3.play()" class="absolute top-[27%] left-[70%] w-9 h-9 bg-sky-400 text-white p-1">
+        R3
+    </button>
+    <button onclick="r2.play()" class="absolute top-[52%] left-[80%] w-9 h-9 bg-sky-400 text-white p-1">
+        R2
+    </button>
+    <button onclick="r1.play()" class="absolute top-[65%] left-[70%] w-9 h-9 bg-sky-400 text-white p-1">
+        R1
+    </button>
+    <button onclick="m.play()" class="absolute top-[65%] left-[48%] w-9 h-9 bg-sky-400 text-white p-1">
+        M
+    </button>
+</div>
+<p>The map above shows the approximate location of the seven Oracle spawnpoints. You can click on each of them as well to hear what that Oracle sounds like. Some players with perfect pitch train themselves to do the whole encounter solo, though this is hardly necessary. The best strategy is to assign each Guardian an Oracle, other than the one person who covers both L1 and L2 as these are the easiest to see together. When the Oracles begin, Guardians call out the <b>order</b> in which the Oracles spawn in. Don't call out the name of the Oracle, just count up when you see your Oracle. The person who sees the first Oracle spawn should call out "one." Then the next person who sees one says "two," and so on until the sequence ends. Then, break the Oracles in the same order, calling out the number every time you shoot one. Call out "one" when you break the first one, "two" when you break the second, and so on. This is the easiest way to repeat the sequence.</p>
+</div>
+
+
+
+<script>
+    const l3 = new Audio("vogpics/audio/l3.mp3");
+    const l2 = new Audio("vogpics/audio/l2.mp3");
+    const l1 = new Audio("vogpics/audio/l1.mp3");
+    const r1 = new Audio("vogpics/audio/r1.mp3");
+    const r2 = new Audio("vogpics/audio/r2.mp3");
+    const r3 = new Audio("vogpics/audio/r3.mp3");
+    const m = new Audio("vogpics/audio/m.mp3");
+    l3.preload = "auto";
+    l2.preload = "auto";
+    l1.preload = "auto";
+    r3.preload = "auto";
+    r2.preload = "auto";
+    r1.preload = "auto";
+    m.preload = "auto";
+</script>
+
+
+        <script>
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.remove('opacity-0', 'translate-y-6');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+<footer class="flex px-10 pt-24 mt-auto w-full h-48 bg-gradient-to-b from-transparent from-0% to-slate-950 to-40% columns-2 justify-between text-white items-center">
+    <div>
+Bryce Bishop, 2026<br><a href="mailto:bbishop2@ashland.edu"><u>bbishop2@ashland.edu</u></a><br>Ashland University
+</div>
+<div class="flex gap-4"><a href="www.linkedin.com/in/bryce-bishop-82443829a"><img src="homepagepics/linkedin.png" class="h-10 w-10"></a><a href="https://profile.indeed.com/p/56bc7rm"><img src="homepagepics/indeed.png" class="h-10 w-auto"></a></div>
+</footer>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+

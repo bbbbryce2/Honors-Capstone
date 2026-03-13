@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" class="font-sans overscroll-none">
+    <script>
+    window.addEventListener('load', () => {
+        document.querySelectorAll('.page-fade').forEach(el => {
+            el.classList.remove('opacity-0', 'translate-y-4');
+        });
+    });
+</script>
+
+<link href="./dist/output.css" rel="stylesheet">
+<head>
+    <link
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+  rel="stylesheet"
+/>
+<link rel="icon" type="image/png" href="homepagepics/logo.png">
+    <title>Kabr's Raid Journal</title>
+    <meta charset="utf-8">
+</head>
+
+<body style="background-image: url('vogpics/background.jpg')"
+    class="bg-cover bg-center bg-fixed min-h-screen flex flex-col">
+    
+    <header class="fixed top-0 left-0 w-full h-20 bg-gradient-to-br from-red-800 to-red-950">
+       <nav class="flex items-center h-20 w-auto text-white">
+            <div class="flex flex-1 items-center h-20 w-19">
+                <a href="index.html">
+                     <div class="flex items-center justify-center h-12 w-12 rounded-full bg-gradient-to-br from-slate-700 to-slate-900 ml-4">
+                        <img class="h-auto w-auto " src="homepagepics/logo.png" alt="Website Logo">
+                    </div>
+                </a>
+            </div>
+            <div class="flex-1 flex justify-center">
+                <a href="index.html" class=" text-3xl font-semibold">Kabr's Raid Journal
+                </a>
+            </div>
+            <a class="flex flex-1"></a>
+       </nav> 
+    
+    </header>
+
+ <div id="data" class="page-fade opacity-0 translate-y-4 transition-all duration-700 flex flex-col text-white bg-white/10 backdrop-blur-md rounded-xl w-[95%] h-5/6 mx-auto mt-32 p-10">
+<div id="name" class="w-full flex justify-center text-4xl font-bold">The Gatekeepers</div>
+<img src="vogpics/gatekeeper.jpg" class="w-3/5 h-auto m-8 self-center">
+<p class="text-3xl font-semibold my-4">Room Layout:</p>
+<p>This encounter takes place in the Glass Throne, the final room of the raid. There are two Vex portals on the left and right, both of which have a plate in front of them that is used to turn them on. Going through the left portal will take you to a red, sandy room, while the right portal will take you to a green jungle room. These rooms are often called Mars (red sand) and Venus (jungle),  but you can use whatever callouts you like.</p>
+<p class="text-3xl font-semibold my-4">Mechanics:</p>
+<p>Two players have the exciting jobs of sitting on the plates for the whole encounter to keep the portals open. For the rest of the team, things are much more interesting. A Gatekeeper Hydra will spawn at middle, and attacking this will begin the ecounter. Killing the Gatekeeper will drop the Aegis, which should be picked up by a player. Once the portals are open, one player should enter each portal. Inside of each portal is a conflux that must be defended just like the Confluxes encounter. Sometimes a Minotaur with an immune shield will spawn in, and this shield can only be destroyed by attacking it with the Aegis. However, when any player with the Aegis teleports, they are locked out of using the teleporter for a short duration. This means that the shield must be handed off from Guardian to Guardian to protect both confluxes. Also note that Gatekeepers will continue to spawn in the main room, and whenever they are alive they block players from teleporting. Kill them quicly to keep the rhythm. Here is an example runthrough:
+    <br><br>
+    One player grabs the Aegis and two others enter into the portals. The Aegis player waits for one of the portal players to call for help, and then enters their portal. The Aegis player kills the Minotaur, then drops the shield for the other player. This other player takes the Aegis back to the main room, where they drop it for the remaining player not holding a plate. This player enters into the other portal, kills their Minotaur, and then repeats the cycle.
+    <br><br>
+    Continue repeating this cycle until the confluxes dissapear from the rooms. When this happens, all players should head back to the main room and defend the new conflux that has been created in the far side of the main room. Defend this until the encounter ends.
+</p>
+</div>
+
+
+
+
+
+
+        <script>
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.remove('opacity-0', 'translate-y-6');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+<footer class="flex px-10 pt-24 mt-auto w-full h-48 bg-gradient-to-b from-transparent from-0% to-slate-950 to-40% columns-2 justify-between text-white items-center">
+    <div>
+Bryce Bishop, 2026<br><a href="mailto:bbishop2@ashland.edu"><u>bbishop2@ashland.edu</u></a><br>Ashland University
+</div>
+<div class="flex gap-4"><a href="www.linkedin.com/in/bryce-bishop-82443829a"><img src="homepagepics/linkedin.png" class="h-10 w-10"></a><a href="https://profile.indeed.com/p/56bc7rm"><img src="homepagepics/indeed.png" class="h-10 w-auto"></a></div>
+</footer>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
