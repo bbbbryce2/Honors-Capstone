@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en" class="font-sans overscroll-none">
+    <script>
+    window.addEventListener('load', () => {
+        document.querySelectorAll('.page-fade').forEach(el => {
+            el.classList.remove('opacity-0', 'translate-y-4');
+        });
+    });
+</script>
+
+<link href="./dist/output.css" rel="stylesheet">
+<head>
+    <link
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+  rel="stylesheet"
+/>
+<link rel="icon" type="image/png" href="homepagepics/logo.png">
+    <title>Kabr's Raid Journal</title>
+    <meta charset="utf-8">
+</head>
+
+<body style="background-image: url('vogpics/background.jpg')"
+    class="bg-cover bg-center bg-fixed min-h-screen flex flex-col">
+    
+    <header class="fixed top-0 left-0 w-full h-20 bg-gradient-to-br from-red-800 to-red-950">
+       <nav class="flex items-center h-20 w-auto text-white">
+            <div class="flex flex-1 items-center h-20 w-19">
+                <a href="index.html">
+                     <div class="flex items-center justify-center h-12 w-12 rounded-full bg-gradient-to-br from-slate-700 to-slate-900 ml-4">
+                        <img class="h-auto w-auto " src="homepagepics/logo.png" alt="Website Logo">
+                    </div>
+                </a>
+            </div>
+            <div class="flex-1 flex justify-center">
+                <a href="index.html" class=" text-3xl font-semibold">Kabr's Raid Journal
+                </a>
+            </div>
+            <a class="flex flex-1"></a>
+       </nav> 
+    
+    </header>
+
+ <div id="data" class="page-fade opacity-0 translate-y-4 transition-all duration-700 flex flex-col text-white bg-white/10 backdrop-blur-md rounded-xl w-[95%] h-5/6 mx-auto mt-32 p-10">
+<div id="name" class="w-full flex justify-center text-4xl font-bold">The Gatekeepers</div>
+<img src="vogpics/gatekeeper.jpg" class="w-3/5 h-auto m-8 self-center">
+<p class="text-3xl font-semibold my-4">Room Layout:</p>
+<p>This encounter takes place in the Glass Throne, the final room of the raid. There are two Vex portals on the left and right, both of which have a plate in front of them that is used to turn them on. Going through the left portal will take you to a red, sandy room, while the right portal will take you to a green jungle room. These rooms are often called Mars (red sand) and Venus (jungle),  but you can use whatever callouts you like.</p>
+<p class="text-3xl font-semibold my-4">Mechanics:</p>
+<p>Two players have the exciting jobs of sitting on the plates for the whole encounter to keep the portals open. For the rest of the team, things are much more interesting. A Gatekeeper Hydra will spawn at middle, and attacking this will begin the ecounter. Killing the Gatekeeper will drop the Aegis, which should be picked up by a player. Once the portals are open, one player should enter each portal. Inside of each portal is a conflux that must be defended just like the Confluxes encounter. Sometimes a Minotaur with an immune shield will spawn in, and this shield can only be destroyed by attacking it with the Aegis. However, when any player with the Aegis teleports, they are locked out of using the teleporter for a short duration. This means that the shield must be handed off from Guardian to Guardian to protect both confluxes. Also note that Gatekeepers will continue to spawn in the main room, and whenever they are alive they block players from teleporting. Kill them quicly to keep the rhythm. Here is an example runthrough:
+    <br><br>
+    One player grabs the Aegis and two others enter into the portals. The Aegis player waits for one of the portal players to call for help, and then enters their portal. The Aegis player kills the Minotaur, then drops the shield for the other player. This other player takes the Aegis back to the main room, where they drop it for the remaining player not holding a plate. This player enters into the other portal, kills their Minotaur, and then repeats the cycle.
+    <br><br>
+    Continue repeating this cycle until the confluxes dissapear from the rooms. When this happens, all players should head back to the main room and defend the new conflux that has been created in the far side of the main room. Defend this until the encounter ends.
+</p>
+</div>
+<div id="comments-section" 
+     class="page-fade opacity-0 translate-y-4 transition-all duration-700 
+            flex flex-col text-white bg-white/10 backdrop-blur-md rounded-xl 
+            w-[95%] mx-auto mt-10 p-6 relative">
+
+    <div class="flex justify-between items-center mb-4">
+        <h2 class="text-3xl font-bold">Comments</h2>
+
+        <!-- Button to open modal -->
+        <button id="open-comment-modal"
+            class="bg-red-700 hover:bg-red-800 transition text-white font-semibold 
+                   py-2 px-4 rounded">
+            Add Comment
+        </button>
+    </div>
+
+    <!-- Where comments will appear -->
+    <div id="comments-list" class="space-y-4"></div>
+</div>
+
+
+
+
+
+
+
+        <script>
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.remove('opacity-0', 'translate-y-6');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+<footer class="flex px-10 pt-24 mt-auto w-full h-48 bg-gradient-to-b from-transparent from-0% to-slate-950 to-40% columns-2 justify-between text-white items-center">
+    <div>
+Bryce Bishop, 2026<br><a href="mailto:bbishop2@ashland.edu"><u>bbishop2@ashland.edu</u></a><br>Ashland University
+</div>
+<div class="flex gap-4"><a href="www.linkedin.com/in/bryce-bishop-82443829a"><img src="homepagepics/linkedin.png" class="h-10 w-10"></a><a href="https://profile.indeed.com/p/56bc7rm"><img src="homepagepics/indeed.png" class="h-10 w-auto"></a></div>
+</footer>
+<!-- COMMENT MODAL -->
+<div id="comment-modal" 
+     class="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center 
+            hidden z-50">
+
+    <div class="bg-slate-900 text-white p-6 rounded-xl w-96 space-y-4">
+
+        <h3 class="text-2xl font-bold">Add a Comment</h3>
+
+        <input id="username" placeholder="Name (optional)"
+            class="w-full p-2 rounded bg-white/20 text-white placeholder-gray-300 outline-none" />
+
+        <textarea id="comment" placeholder="Write a comment..."
+            class="w-full p-2 rounded bg-white/20 text-white placeholder-gray-300 outline-none h-24"></textarea>
+
+        <div class="flex justify-end gap-3">
+            <button id="close-comment-modal"
+                class="py-2 px-4 rounded bg-gray-600 hover:bg-gray-700">
+                Cancel
+            </button>
+
+            <button id="submit-comment"
+                class="py-2 px-4 rounded bg-red-700 hover:bg-red-800">
+                Post
+            </button>
+        </div>
+    </div>
+</div>
+<script>
+// Automatically detect page name
+const path = window.location.pathname;
+const fileName = path.substring(path.lastIndexOf('/') + 1);
+const PAGE_ID = fileName.replace(".html", "");
+
+const AVATARS = [
+    "vowpics/ascendantplane.png",
+    "vowpics/blackgarden.png",
+    "vowpics/blackheart.png",
+    "vowpics/blank.png",
+    "vowpics/commune.png",
+    "vowpics/darkness.png",
+    "vowpics/drink.png",
+    "vowpics/earth.png",
+    "vowpics/enter.png",
+    "vowpics/fleet.png",
+    "vowpics/give.png",
+    "vowpics/grief.png",
+    "vowpics/guardian.png",
+    "vowpics/hive.png",
+    "vowpics/kill.png",
+    "vowpics/knowledge.png",
+    "vowpics/light.png",
+    "vowpics/love.png",
+    "vowpics/pyramid.png",
+    "vowpics/savathun.png",
+    "vowpics/scorn.png",
+    "vowpics/stop.png",
+    "vowpics/tower.png",
+    "vowpics/traveler.png",
+    "vowpics/witness.png",
+    "vowpics/worm.png",
+    "vowpics/worship.png"
+];
+
+
+// Modal controls
+const modal = document.getElementById("comment-modal");
+document.getElementById("open-comment-modal").onclick = () => modal.classList.remove("hidden");
+document.getElementById("close-comment-modal").onclick = () => modal.classList.add("hidden");
+
+// Load comments
+async function loadComments() {
+    const res = await fetch(`http://localhost:3000/comments?page_id=${PAGE_ID}`);
+    const comments = await res.json();
+
+    const list = document.getElementById("comments-list");
+    list.innerHTML = "";
+
+    comments.forEach(c => {
+        const div = document.createElement("div");
+        div.className = "p-3 bg-white/10 rounded";
+   const avatar = getRandomAvatar();
+
+div.innerHTML = `
+    <div class="flex items-center gap-3">
+        <img src="${avatar}" 
+             class="w-16 h-16">
+
+        <div>
+            <div class="font-semibold">${c.username || "Anonymous"}</div>
+            <div>${c.content}</div>
+            <div class="text-xs text-gray-300 mt-1">${c.created_at}</div>
+        </div>
+    </div>
+`;
+        list.appendChild(div);
+    });
+}
+
+function getRandomAvatar() {
+    const index = Math.floor(Math.random() * AVATARS.length);
+    return AVATARS[index];
+}
+
+//test because thingy is broken
+document.getElementById("submit-comment").onclick = async () => {
+    const username = document.getElementById("username").value;
+    const content = document.getElementById("comment").value;
+
+    if (!content.trim()) return;
+
+    try {
+        const res = await fetch("http://localhost:3000/comments", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+                page_id: PAGE_ID,
+                username,
+                content
+            })
+        });
+
+        console.log("POST status:", res.status);
+        const data = await res.json();
+        console.log("POST response:", data);
+
+    } catch (err) {
+        console.error("POST error:", err);
+    }
+
+    document.getElementById("comment").value = "";
+    modal.classList.add("hidden");
+
+    loadComments();
+};
+
+
+
+
+
+// Post comment
+document.getElementById("submit-comment").onclick = async () => {
+    const username = document.getElementById("username").value;
+    const content = document.getElementById("comment").value;
+
+    if (!content.trim()) return;
+
+    await fetch("http://localhost:3000/comments", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+            page_id: PAGE_ID,
+            username,
+            content
+        })
+    });
+
+    // Reset + close modal
+    document.getElementById("comment").value = "";
+    modal.classList.add("hidden");
+
+    loadComments();
+};
+
+// Load comments on page load
+loadComments();
+</script>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+

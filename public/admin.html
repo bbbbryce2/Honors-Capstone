@@ -1,0 +1,85 @@
+<script>
+    const password = prompt("Enter admin password:");
+    if (password !== "bbishop2") {
+        document.body.innerHTML = "<h1 class='text-center mt-20 text-3xl'>Access Denied</h1>";
+        throw new Error("Unauthorized");
+    }
+</script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin – Comments</title>
+    <link href="./dist/output.css" rel="stylesheet">
+</head>
+
+<body class="bg-slate-900 text-white p-10">
+
+    <h1 class="text-4xl font-bold mb-6">All Comments</h1>
+<div class="flex items-center gap-4 mb-6">
+    <label class="text-lg font-semibold">Filter by page:</label>
+
+    <select id="page-filter" class="bg-slate-800 text-white p-2 rounded border border-slate-600">
+    <option value="all">All Pages</option>
+</select>
+</div>
+    <div id="comments-container" class="space-y-4"></div>
+
+    <script>
+        async function loadAllComments() {
+    const filter = document.getElementById("page-filter").value;
+
+    const res = await fetch(`http://localhost:3000/comments?page_id=${filter}`);
+    const comments = await res.json();
+
+    const container = document.getElementById("comments-container");
+    container.innerHTML = "";
+
+    comments.forEach(c => {
+        const div = document.createElement("div");
+        div.className = "p-4 bg-white/10 rounded flex justify-between items-center";
+
+        div.innerHTML = `
+            <div>
+                <div class="font-semibold">${c.username || "Anonymous"}</div>
+                <div class="text-sm text-gray-300">${c.page_id}</div>
+                <div>${c.content}</div>
+                <div class="text-xs text-gray-400 mt-1">${c.created_at}</div>
+            </div>
+
+            <button class="bg-red-700 hover:bg-red-800 px-3 py-1 rounded"
+                onclick="deleteComment(${c.id})">
+                Delete
+            </button>
+        `;
+
+        container.appendChild(div);
+    });
+}
+async function loadPageList() {
+    const res = await fetch("http://localhost:3000/pages");
+    const pages = await res.json();
+
+    const select = document.getElementById("page-filter");
+
+    pages.forEach(page => {
+        const opt = document.createElement("option");
+        opt.value = page;
+        opt.textContent = page;
+        select.appendChild(opt);
+    });
+}
+document.getElementById("page-filter").addEventListener("change", loadAllComments);
+        async function deleteComment(id) {
+            await fetch(`http://localhost:3000/comments/${id}`, {
+                method: "DELETE"
+            });
+
+            loadPageList().then(loadAllComments);
+        }
+
+        loadPageList().then(loadAllComments);
+    </script>
+
+</body>
+</html>

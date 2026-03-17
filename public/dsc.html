@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en" class="font-sans overscroll-none">
+    <script>
+    window.addEventListener('load', () => {
+        document.querySelectorAll('.page-fade').forEach(el => {
+            el.classList.remove('opacity-0', 'translate-y-4');
+        });
+    });
+</script>
+
+
+<head>
+    <link href="./dist/output.css" rel="stylesheet">
+    <link
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+  rel="stylesheet"
+/>
+<link rel="icon" type="image/png" href="homepagepics/logo.png">
+    <title>Kabr's Raid Journal</title>
+    <meta charset="utf-8">
+</head>
+
+<body style="background-image: url('dscpics/background.jpg')"
+    class="bg-cover bg-center bg-fixed min-h-screen flex flex-col">
+    
+    <header class="fixed top-0 left-0 w-full h-20 bg-gradient-to-br from-red-800 to-red-950">
+       <nav class="flex items-center h-20 w-auto text-white">
+            <div class="flex flex-1 items-center h-20 w-19">
+                <a href="index.html">
+                     <div class="flex items-center justify-center h-12 w-12 rounded-full bg-gradient-to-br from-slate-700 to-slate-900 ml-4">
+                        <img class="h-auto w-auto " src="homepagepics/logo.png" alt="Website Logo">
+                    </div>
+                </a>
+            </div>
+            <div class="flex-1 flex justify-center">
+                <a href="index.html" class=" text-3xl font-semibold">Kabr's Raid Journal
+                </a>
+            </div>
+            <a class="flex flex-1"></a>
+       </nav> 
+    
+    </header>
+
+ <div id="data" class="page-fade opacity-0 translate-y-4 transition-all duration-700 flex flex-col text-white bg-white/10 backdrop-blur-md rounded-xl w-[95%] h-5/6 mx-auto mt-32 p-10">
+      <div id="name_flavor" class="flex w-[100%] h-32 flex-row justify-between items-center">
+        <div id="name" class="text-5xl font-extrabold">Deep Stone Crypt</div>
+        <div id="flavor" class="text-3xl italic">"The chains of legacy must be broken."</div>
+      </div>      
+<div id="desc" class="py-3">House Salvation has discovered the Deep Stone Crypt, the mysterious birthplace of the Exo. This secretive BrayTech laboratory has been the subject of legend for millenia. It is believed the Crypt contains the secret to artificial life, the same secret that BrayTech used to create the Exo race. Stop House Salvation from exploiting this power, saving Europa itself from annihilation in the process.</div>
+<div class="text-3xl mt-4 font-bold py-3">Universal Mechanics:</div>
+<p class="text-xlg font-semibold my-2">Augments:</p>
+<p>Augments are buffs that can be picked up by players. Augments can either be picked up from an augment terminal or can be retrieved from an enemy. Look for an enemy that has the augment symbol floating above their head, kill them, and pick up the buff from the ground.</p>
+<div class="flex flex-row w-full justify-between py-3 items-center">
+    <p class="self-center w-3/5 break-normal">Operator is an augment that is used to interact with elements. Elements that can be used will be highlighted red.</p><div class="flex flex-row justify-evenly w-2/5"><img src="dscpics/operator.png" class="w-32 h-32 object-contain"><img src="dscpics/operatorpanel.jpg" class="w-32 h-32 object-contain"></div>
+</div>
+<div class="flex flex-row w-full justify-between py-3 items-center">
+    <p class="self-center w-3/5 break-normal">Scanner is an augment used to find what elements need to be interacted with. There are many times where multiple elements can be interacted with, but only a few are correct. Correct elements are highlighted yellow.</p><div class="flex flex-row justify-evenly w-2/5"><img src="dscpics/scanner.png" class="w-32 h-32 object-contain"><img src="dscpics/scannerpanel.jpg" class="w-32 h-32 object-contain"></div>
+</div>
+<div class="flex flex-row w-full justify-between py-3 items-center">
+    <p class="self-center w-3/5 break-normal">Suppressor is an augment that is used to stun bosses, an act required to progress mechanics. To suppress a boss, first stand under a floating suppressor orb and shoot at the boss once they start glowing blue.</p><div class="flex flex-row items-center justify-evenly w-2/5"><img src="dscpics/suppressor.png" class="w-32 h-32 object-contain"><img class="h-32 w-32 object-cover shrink-0" src="dscpics/suppressororb.jpg"></div>
+</div>
+<div class="flex flex-row w-full justify-between py-3 items-center">
+    <p class="self-center w-3/5 break-normal">All augments can be deposited and picked up from terminals. Note that some terminals are linked, meaning they share an augment that is placed in them, but if it is taken from either it will be gone from both. Sentinel Servitors can spawn in during encounters, and while they are alive they will lock players out of using these terminals. Kill the Servitors to restore function.</p><div class="flex flex-row items-center justify-evenly w-2/5"><img src="dscpics/augment.jpg" class="w-56 h-auto object-contain"></div>
+</div>
+<p class="text-xlg font-semibold my-2">Radioactive Cores (Bombs):</p>
+<p>Radioactive Cores (or bombs for short) are used in the last two encounters. These bombs will explode if left on the ground for too long. When picked up, the Guardian holding them will be slowed and begin gaining stacks of Radiation. If they hit ten stacks, they will die. Another Guardian can go next to them and interact with them to take their bomb. Communicate radiation levels to ensure survival.</p>
+<div class="flex justify-evenly my-4">INSERT PICTURE OF BOMB AND HOLDER HERE</div>
+
+<div class="text-3xl mt-4 font-bold py-3">Encounters:</div>
+<div id="encounters" class="flex flex-row py-10 items-center justify-between w-full">
+
+<div class="reveal opacity-0 translate-y-6 transition-all duration-[1200ms] delay-[0ms]">
+<a href="desolation.html" class="relative group transition-transform duration-300 hover:scale-105">
+    <div class="absolute inset-0 flex items-center justify-center 
+                    bg-black/50 opacity-0 group-hover:opacity-100 
+                    transition-opacity duration-300">
+            <span class="text-white text-center px-2 text-lg font-semibold">Find the Crypt</span>
+        </div>
+    <img class="w-40 h-40 border-solid border-4 border-red-800" src="dscpics/discoversmall.jpg"></a>
+</div>
+
+<div class="reveal opacity-0 translate-y-6 transition-all duration-[1200ms] delay-[150ms]">
+<a href="security.html" class="relative group transition-transform duration-300 hover:scale-105 inline-block">
+    <div class="absolute inset-0 flex items-center justify-center 
+                    bg-black/50 opacity-0 group-hover:opacity-100 
+                    transition-opacity duration-300">
+            <span class="text-white text-center px-2 text-lg font-semibold">Crypt Security</span>
+        </div>
+    <img class="w-40 h-auto border-solid border-4 border-red-800" src="dscpics/securitysmall.jpg"></a>
+</div>
+
+<div class="reveal opacity-0 translate-y-6 transition-all duration-[1200ms] delay-[300ms]">
+<a href="atraks.html" class="relative group transition-transform duration-300 hover:scale-105 inline-block">
+    <div class="absolute inset-0 flex items-center justify-center 
+                    bg-black/50 opacity-0 group-hover:opacity-100 
+                    transition-opacity duration-300">
+            <span class="text-white text-center px-2 text-lg font-semibold">Atraks-1, Fallen Exo</span>
+        </div>
+    <img class="w-40 h-auto border-solid border-4 border-red-800" src="dscpics/Atrakssmall.jpg"></a>
+</div>
+
+<div class="reveal opacity-0 translate-y-6 transition-all duration-[1200ms] delay-[450ms]">
+<a href="spacewalk.html" class="relative group transition-transform duration-300 hover:scale-105 inline-block">
+    <div class="absolute inset-0 flex items-center justify-center 
+                    bg-black/50 opacity-0 group-hover:opacity-100 
+                    transition-opacity duration-300">
+            <span class="text-white text-center px-2 text-lg font-semibold">Spacewalk</span>
+        </div>
+    <img class="w-40 h-auto border-solid border-4 border-red-800" src="dscpics/spacewalksmall.jpg"></a>
+</div>
+
+<div class="reveal opacity-0 translate-y-6 transition-all duration-[1200ms] delay-[600ms]">
+<a href="nuclear.html" class="relative group transition-transform duration-300 hover:scale-105 inline-block">
+    <div class="absolute inset-0 flex items-center justify-center 
+                    bg-black/50 opacity-0 group-hover:opacity-100 
+                    transition-opacity duration-300">
+            <span class="text-white text-center px-2 text-lg font-semibold">Nuclear Descent</span>
+        </div>
+    <img class="w-40 h-auto border-solid border-4 border-red-800" src="dscpics/descentsmall.jpg"></a>
+</div>
+
+<div  class="reveal opacity-0 translate-y-6 transition-all duration-[1200ms] delay-[750ms]">
+<a href="taniks.html" class="relative group transition-transform duration-300 hover:scale-105 inline-block">
+    <div class="absolute inset-0 flex items-center justify-center 
+                    bg-black/50 opacity-0 group-hover:opacity-100 
+                    transition-opacity duration-300">
+            <span class="text-white text-center px-2 text-lg font-semibold">Taniks, the Abomination</span>
+        </div>
+    <img class="w-40 h-auto border-solid border-4 border-red-800" src="dscpics/tanikssmall.jpg"></a>
+</div>
+
+</div>
+
+</div>
+<div id="comments-section" 
+     class="page-fade opacity-0 translate-y-4 transition-all duration-700 
+            flex flex-col text-white bg-white/10 backdrop-blur-md rounded-xl 
+            w-[95%] mx-auto mt-10 p-6 relative">
+
+    <div class="flex justify-between items-center mb-4">
+        <h2 class="text-3xl font-bold">Comments</h2>
+
+        <!-- Button to open modal -->
+        <button id="open-comment-modal"
+            class="bg-red-700 hover:bg-red-800 transition text-white font-semibold 
+                   py-2 px-4 rounded">
+            Add Comment
+        </button>
+    </div>
+
+    <!-- Where comments will appear -->
+    <div id="comments-list" class="space-y-4"></div>
+</div>
+
+
+
+
+
+
+
+        <script>
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.remove('opacity-0', 'translate-y-6');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+<footer class="flex px-10 pt-24 mt-auto w-full h-48 bg-gradient-to-b from-transparent from-0% to-slate-950 to-40% columns-2 justify-between text-white items-center">
+    <div>
+Bryce Bishop, 2026<br><a href="mailto:bbishop2@ashland.edu"><u>bbishop2@ashland.edu</u></a><br>Ashland University
+</div>
+<div class="flex gap-4"><a href="www.linkedin.com/in/bryce-bishop-82443829a"><img src="homepagepics/linkedin.png" class="h-10 w-10"></a><a href="https://profile.indeed.com/p/56bc7rm"><img src="homepagepics/indeed.png" class="h-10 w-auto"></a></div>
+</footer>
+<!-- COMMENT MODAL -->
+<div id="comment-modal" 
+     class="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center 
+            hidden z-50">
+
+    <div class="bg-slate-900 text-white p-6 rounded-xl w-96 space-y-4">
+
+        <h3 class="text-2xl font-bold">Add a Comment</h3>
+
+        <input id="username" placeholder="Name (optional)"
+            class="w-full p-2 rounded bg-white/20 text-white placeholder-gray-300 outline-none" />
+
+        <textarea id="comment" placeholder="Write a comment..."
+            class="w-full p-2 rounded bg-white/20 text-white placeholder-gray-300 outline-none h-24"></textarea>
+
+        <div class="flex justify-end gap-3">
+            <button id="close-comment-modal"
+                class="py-2 px-4 rounded bg-gray-600 hover:bg-gray-700">
+                Cancel
+            </button>
+
+            <button id="submit-comment"
+                class="py-2 px-4 rounded bg-red-700 hover:bg-red-800">
+                Post
+            </button>
+        </div>
+    </div>
+</div>
+<script>
+// Automatically detect page name
+const path = window.location.pathname;
+const fileName = path.substring(path.lastIndexOf('/') + 1);
+const PAGE_ID = fileName.replace(".html", "");
+
+const AVATARS = [
+    "vowpics/ascendantplane.png",
+    "vowpics/blackgarden.png",
+    "vowpics/blackheart.png",
+    "vowpics/blank.png",
+    "vowpics/commune.png",
+    "vowpics/darkness.png",
+    "vowpics/drink.png",
+    "vowpics/earth.png",
+    "vowpics/enter.png",
+    "vowpics/fleet.png",
+    "vowpics/give.png",
+    "vowpics/grief.png",
+    "vowpics/guardian.png",
+    "vowpics/hive.png",
+    "vowpics/kill.png",
+    "vowpics/knowledge.png",
+    "vowpics/light.png",
+    "vowpics/love.png",
+    "vowpics/pyramid.png",
+    "vowpics/savathun.png",
+    "vowpics/scorn.png",
+    "vowpics/stop.png",
+    "vowpics/tower.png",
+    "vowpics/traveler.png",
+    "vowpics/witness.png",
+    "vowpics/worm.png",
+    "vowpics/worship.png"
+];
+
+
+// Modal controls
+const modal = document.getElementById("comment-modal");
+document.getElementById("open-comment-modal").onclick = () => modal.classList.remove("hidden");
+document.getElementById("close-comment-modal").onclick = () => modal.classList.add("hidden");
+
+// Load comments
+async function loadComments() {
+    const res = await fetch(`http://localhost:3000/comments?page_id=${PAGE_ID}`);
+    const comments = await res.json();
+
+    const list = document.getElementById("comments-list");
+    list.innerHTML = "";
+
+    comments.forEach(c => {
+        const div = document.createElement("div");
+        div.className = "p-3 bg-white/10 rounded";
+   const avatar = getRandomAvatar();
+
+div.innerHTML = `
+    <div class="flex items-center gap-3">
+        <img src="${avatar}" 
+             class="w-16 h-16">
+
+        <div>
+            <div class="font-semibold">${c.username || "Anonymous"}</div>
+            <div>${c.content}</div>
+            <div class="text-xs text-gray-300 mt-1">${c.created_at}</div>
+        </div>
+    </div>
+`;
+        list.appendChild(div);
+    });
+}
+
+function getRandomAvatar() {
+    const index = Math.floor(Math.random() * AVATARS.length);
+    return AVATARS[index];
+}
+
+//test because thingy is broken
+document.getElementById("submit-comment").onclick = async () => {
+    const username = document.getElementById("username").value;
+    const content = document.getElementById("comment").value;
+
+    if (!content.trim()) return;
+
+    try {
+        const res = await fetch("http://localhost:3000/comments", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+                page_id: PAGE_ID,
+                username,
+                content
+            })
+        });
+
+        console.log("POST status:", res.status);
+        const data = await res.json();
+        console.log("POST response:", data);
+
+    } catch (err) {
+        console.error("POST error:", err);
+    }
+
+    document.getElementById("comment").value = "";
+    modal.classList.add("hidden");
+
+    loadComments();
+};
+
+
+
+
+
+// Post comment
+document.getElementById("submit-comment").onclick = async () => {
+    const username = document.getElementById("username").value;
+    const content = document.getElementById("comment").value;
+
+    if (!content.trim()) return;
+
+    await fetch("http://localhost:3000/comments", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+            page_id: PAGE_ID,
+            username,
+            content
+        })
+    });
+
+    // Reset + close modal
+    document.getElementById("comment").value = "";
+    modal.classList.add("hidden");
+
+    loadComments();
+};
+
+// Load comments on page load
+loadComments();
+</script>
+</body>
+
+</html>
+
+
+
+
