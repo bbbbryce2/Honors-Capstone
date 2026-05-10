@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en" class="font-sans overscroll-none">
+    <script>
+    window.addEventListener('load', () => {
+        document.querySelectorAll('.page-fade').forEach(el => {
+            el.classList.remove('opacity-0', 'translate-y-4');
+        });
+    });
+</script>
+
+<link href="./dist/output.css" rel="stylesheet">
+<head>
+    <link
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+  rel="stylesheet"
+/>
+<link rel="icon" type="image/png" href="homepagepics/logo.png">
+    <title>Kabr's Raid Journal</title>
+    <meta charset="utf-8">
+</head>
+
+<body style="background-image: url('rootpics/background.jpg')"
+    class="bg-cover bg-center bg-fixed min-h-screen flex flex-col">
+    
+    <header class="fixed top-0 left-0 w-full h-20 bg-gradient-to-br from-red-800 to-red-950">
+       <nav class="flex items-center h-20 w-auto text-white">
+            <div class="flex flex-1 items-center h-20 w-19">
+                <a href="index.html">
+                     <div class="flex items-center justify-center h-12 w-12 rounded-full bg-gradient-to-br from-slate-700 to-slate-900 ml-4">
+                        <img class="h-auto w-auto " src="homepagepics/logo.png" alt="Website Logo">
+                    </div>
+                </a>
+            </div>
+            <div class="flex-1 flex justify-center">
+                <a href="index.html" class=" text-3xl font-semibold">Kabr's Raid Journal
+                </a>
+            </div>
+            <a class="flex flex-1"></a>
+       </nav> 
+    
+    </header>
+
+ <div id="data" class="page-fade opacity-0 translate-y-4 transition-all duration-700 flex flex-col text-white bg-white/10 backdrop-blur-md rounded-xl w-[95%] h-5/6 mx-auto mt-32 p-10">
+<div id="name" class="w-full flex justify-center text-4xl font-bold">Zo'aurc, Explicator of Planets</div>
+<img src="rootpics/explicator.jpg" class="w-3/5 h-auto m-8 self-center">
+<p class="text-3xl font-semibold my-4">Room Layout:</p>
+<p>This encounter takes place in a single small room. Four triangular platforms are floating off to the left and right sides of the mian area, each with planets floating above their vertices (tips.) There are also three plates in the middle with planets floating above them.</p>
+<img src="rootpics/explicatormap.png" class="h-auto w-96 self-center my-4">
+<p class="text-3xl font-semibold my-4">Mechanics:</p>
+<p>Designate one player on your team to each of the four triangle platforms. The other two players will instead focus on killing enemies. Begin the encounter by disturbing the boss at the front of the room.
+    <br><br>
+    As soon as the encounter starts, plate players should head to their plates, enemy clears should take up positions at middle, and everyone should start killing enemies. Two Centurions will spawn in, and after both are killed, it will spawn in a Colussus at each plate. Each plate player needs to kill one of these Colossuses to get the required buff, so while other players can help them, be careful not to steal another player's kill. Killing these Colossuses will grant a buff called Planetary Insight.
+    <br><br>
+    Players with the Planetary Insight buff will be able to see which of the Outer Planets are Light and Dark. There will be two of one kind and one of the other on each triangular platform.</p>
+    <div class="flex flex-row w-full justify-around my-8">
+    
+    <div class="flex flex-col items-center text-center">
+        <img src="rootpics/lightplanet.png" class="w-52 h-52 mb-4">
+        <p>Light Planet</p>
+    </div>
+
+    <div class="flex flex-col items-center text-center">
+        <img src="rootpics/darkplanet.png" class="w-52 h-52 mb-4">
+        <p>Dark Planet</p>
+    </div>
+    </div>
+    <p>Shortly after all players have picked up Planetary Insight, a second temporary buff called Planetary Shift will be applied to the whole team. This buff makes small glowing orbs appear below each planet. You can interact with an orb to "pick up" a planet, and interact with another one to drop the planet off at that position. The goal is to pick up the planet that doesn't match the rest on your triangle, and swap it over to the triangle across from you. The bottom left triangle swaps with the bottom right, and the top left swaps with the top right. You will need to call out which spot the other player needs to drop their planet at; this is normally done by calling out "left," "right," or "top." If all four planets are successfully swapped, the message "The indexed planets reveal themselves" will appear in chat.
+        <br>
+        <br>
+        The three Inner planets will now be revealed as either Light or Dark, and will also have an interact orb beneath them. One Outer Planet with a matching color needs to be brought to each of the inner planets. Quickly communicate with the team who will cover what planet. Once all three planets are activated, head to the middle to prepare for damage.
+        <br>
+        <br>
+        The plates beneath the Inner Planets will begin glowing a color matching their element, either white for Light or orange for Dark. The boss will also begin glowing either of these colors (he will always glow the color you have two plates in.) Step onto a plate of this color to receive a buff allowing you to damage the boss. This buff is rather short, but you are able to leave the plate once you have it and still do damage. There will also be a small highlighted chunk of health on the boss's health bar, faillng to do more damage than this in your current plate will end the damage phase early. The boss will, after a short period, throw a fire tornado towards the plate, this signals the end of damage on that plate and you should probably move away. The boss will begin glowing another color; head to the next matching plate and repeat the process until all three plates have been used. Once the last plate is finished, head back to your positions and prepare to do mechanics again. When you reach the line in the boss's health bar he will enter a final stand, repeating the exact same damage mechanics as before with a new, full set of plates.
+        <br>
+        <br>
+        Explicator is pretty easy to damage as he moves slowly, so you don't need a Divinity to hit crits here. The short length of this damage phase does mean using quick, high-burst damage options is preferable here. The long mechanics between each damage phase also makes it easy to top up on ammo, so ammo is normally not a worry here.
+    </p>
+</div>
+<div id="comments-section" 
+     class="page-fade opacity-0 translate-y-4 transition-all duration-700 
+            flex flex-col text-white bg-white/10 backdrop-blur-md rounded-xl 
+            w-[95%] mx-auto mt-10 p-6 relative">
+
+    <div class="flex justify-between items-center mb-4">
+        <h2 class="text-3xl font-bold">Comments</h2>
+
+        <!-- Button to open modal -->
+        <button id="open-comment-modal"
+            class="bg-red-700 hover:bg-red-800 transition text-white font-semibold 
+                   py-2 px-4 rounded">
+            Add Comment
+        </button>
+    </div>
+
+    <!-- Where comments will appear -->
+    <div id="comments-list" class="space-y-4"></div>
+</div>
+
+
+
+
+
+
+
+        <script>
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.remove('opacity-0', 'translate-y-6');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+<footer class="flex px-10 pt-24 mt-auto w-full h-48 bg-gradient-to-b from-transparent from-0% to-slate-950 to-40% columns-2 justify-between text-white items-center">
+    <div>
+Bryce Bishop, 2026<br><a href="mailto:bbishop2@ashland.edu"><u>bbishop2@ashland.edu</u></a><br>Ashland University
+</div>
+<div class="flex gap-4"><a href="www.linkedin.com/in/bryce-bishop-82443829a"><img src="homepagepics/linkedin.png" class="h-10 w-10"></a><a href="https://profile.indeed.com/p/56bc7rm"><img src="homepagepics/indeed.png" class="h-10 w-auto"></a></div>
+</footer>
+<!-- COMMENT MODAL -->
+<div id="comment-modal" 
+     class="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center 
+            hidden z-50">
+
+    <div class="bg-slate-900 text-white p-6 rounded-xl w-96 space-y-4">
+
+        <h3 class="text-2xl font-bold">Add a Comment</h3>
+
+        <input id="username" placeholder="Name (optional)"
+            class="w-full p-2 rounded bg-white/20 text-white placeholder-gray-300 outline-none" />
+
+        <textarea id="comment" placeholder="Write a comment..."
+            class="w-full p-2 rounded bg-white/20 text-white placeholder-gray-300 outline-none h-24"></textarea>
+
+        <div class="flex justify-end gap-3">
+            <button id="close-comment-modal"
+                class="py-2 px-4 rounded bg-gray-600 hover:bg-gray-700">
+                Cancel
+            </button>
+
+            <button id="submit-comment"
+                class="py-2 px-4 rounded bg-red-700 hover:bg-red-800">
+                Post
+            </button>
+        </div>
+    </div>
+</div>
+<script>
+// Automatically detect page name
+const path = window.location.pathname;
+const fileName = path.substring(path.lastIndexOf('/') + 1);
+const PAGE_ID = fileName.replace(".html", "");
+
+const AVATARS = [
+    "vowpics/ascendantplane.png",
+    "vowpics/blackgarden.png",
+    "vowpics/blackheart.png",
+    "vowpics/blank.png",
+    "vowpics/commune.png",
+    "vowpics/darkness.png",
+    "vowpics/drink.png",
+    "vowpics/earth.png",
+    "vowpics/enter.png",
+    "vowpics/fleet.png",
+    "vowpics/give.png",
+    "vowpics/grief.png",
+    "vowpics/guardian.png",
+    "vowpics/hive.png",
+    "vowpics/kill.png",
+    "vowpics/knowledge.png",
+    "vowpics/light.png",
+    "vowpics/love.png",
+    "vowpics/pyramid.png",
+    "vowpics/savathun.png",
+    "vowpics/scorn.png",
+    "vowpics/stop.png",
+    "vowpics/tower.png",
+    "vowpics/traveler.png",
+    "vowpics/witness.png",
+    "vowpics/worm.png",
+    "vowpics/worship.png"
+];
+
+
+// Modal controls
+const modal = document.getElementById("comment-modal");
+document.getElementById("open-comment-modal").onclick = () => modal.classList.remove("hidden");
+document.getElementById("close-comment-modal").onclick = () => modal.classList.add("hidden");
+
+// Load comments
+async function loadComments() {
+    const res = await fetch(`http://localhost:3000/comments?page_id=${PAGE_ID}`);
+    const comments = await res.json();
+
+    const list = document.getElementById("comments-list");
+    list.innerHTML = "";
+
+    comments.forEach(c => {
+        const div = document.createElement("div");
+        div.className = "p-3 bg-white/10 rounded";
+   const avatar = getRandomAvatar();
+
+div.innerHTML = `
+    <div class="flex items-center gap-3">
+        <img src="${avatar}" 
+             class="w-16 h-16">
+
+        <div>
+            <div class="font-semibold">${c.username || "Anonymous"}</div>
+            <div>${c.content}</div>
+            <div class="text-xs text-gray-300 mt-1">${c.created_at}</div>
+        </div>
+    </div>
+`;
+        list.appendChild(div);
+    });
+}
+
+function getRandomAvatar() {
+    const index = Math.floor(Math.random() * AVATARS.length);
+    return AVATARS[index];
+}
+
+//test because thingy is broken
+document.getElementById("submit-comment").onclick = async () => {
+    const username = document.getElementById("username").value;
+    const content = document.getElementById("comment").value;
+
+    if (!content.trim()) return;
+
+    try {
+        const res = await fetch("http://localhost:3000/comments", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+                page_id: PAGE_ID,
+                username,
+                content
+            })
+        });
+
+        console.log("POST status:", res.status);
+        const data = await res.json();
+        console.log("POST response:", data);
+
+    } catch (err) {
+        console.error("POST error:", err);
+    }
+
+    document.getElementById("comment").value = "";
+    modal.classList.add("hidden");
+
+    loadComments();
+};
+
+
+
+
+
+// Post comment
+document.getElementById("submit-comment").onclick = async () => {
+    const username = document.getElementById("username").value;
+    const content = document.getElementById("comment").value;
+
+    if (!content.trim()) return;
+
+    await fetch("http://localhost:3000/comments", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+            page_id: PAGE_ID,
+            username,
+            content
+        })
+    });
+
+    // Reset + close modal
+    document.getElementById("comment").value = "";
+    modal.classList.add("hidden");
+
+    loadComments();
+};
+
+// Load comments on page load
+loadComments();
+</script>
+</body>
+
+</html>

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en" class="font-sans overscroll-none">
+    <script>
+    window.addEventListener('load', () => {
+        document.querySelectorAll('.page-fade').forEach(el => {
+            el.classList.remove('opacity-0', 'translate-y-4');
+        });
+    });
+</script>
+
+<link href="./dist/output.css" rel="stylesheet">
+<head>
+    <link
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+  rel="stylesheet"
+/>
+<link rel="icon" type="image/png" href="homepagepics/logo.png">
+    <title>Kabr's Raid Journal</title>
+    <meta charset="utf-8">
+</head>
+
+<body style="background-image: url('vowpics/background.jpg')"
+    class="bg-cover bg-center bg-fixed min-h-screen flex flex-col">
+    
+    <header class="fixed top-0 left-0 w-full h-20 bg-gradient-to-br from-red-800 to-red-950">
+       <nav class="flex items-center h-20 w-auto text-white">
+            <div class="flex flex-1 items-center h-20 w-19">
+                <a href="index.html">
+                     <div class="flex items-center justify-center h-12 w-12 rounded-full bg-gradient-to-br from-slate-700 to-slate-900 ml-4">
+                        <img class="h-auto w-auto " src="homepagepics/logo.png" alt="Website Logo">
+                    </div>
+                </a>
+            </div>
+            <div class="flex-1 flex justify-center">
+                <a href="index.html" class=" text-3xl font-semibold">Kabr's Raid Journal
+                </a>
+            </div>
+            <a class="flex flex-1"></a>
+       </nav> 
+    
+    </header>
+
+ <div id="data" class="page-fade opacity-0 translate-y-4 transition-all duration-700 flex flex-col text-white bg-white/10 backdrop-blur-md rounded-xl w-[95%] h-5/6 mx-auto mt-32 p-10">
+<div id="name" class="w-full flex justify-center text-4xl font-bold">Exhibition</div>
+<img src="vowpics/exhibition.png" class="w-3/5 h-auto m-8 self-center">
+<p class="text-3xl font-semibold my-4">Room Layout:</p>
+<p>This encounter is made up of four rooms. Each room has a different layout and a general "left" and "right" side. In between each room is a small waiting area with relic holders.</p>
+<p class="text-3xl font-semibold my-4">Mechanics:</p>
+<p>This encounter is unique because it has three relics that are all used at once. These relics are traded at the waiting areas between each of the main rooms. Putting a relic into a holder will cause that player to be locked out of picking up a new relic for thirty seconds. Organize your team with two players for each of the three relics. These players will swap out in between rooms, as you must deposit all relics in the waiting room to open the next door. The goal of this encounter is to kill sets of two Glyphkeepers, one left and one right, that will drop three glyphs at a time. One of the three glyphs will be shared by both Glyphkeepers, and this is the one to remember. The first room will have one set of Glyphkeepers, the next two, then the last two rooms have three. At the end of each room is a door with symbols near it. Shoot all the common symbols from your room to open the door and continue.
+    <br><br>
+    The first relic is a Darkness beam. This beam is used to kill shielded Taken Knights. Killing these Knights will prompt encounter mechanics and will extend the wipe timer for this encounter, Terminal Resonance. This relic is also important as the rest of the team will be able to read one of the sets of dropped glyphs and the relic holder can read the other, meaning this player specifically must communicate with the rest of the team to find the correct symbol.
+    <br><br>
+    The next relic is the Aegis from Vault of Glass. Given to the team for the second room, this relic is simple. Everyone will begin getting stacks of Pervading Darkness, and using the Aegis's shield is the only way to clear it. To make it easier for the Aegis holder to clear everyone, it is suggested to have one group of people on the left side of the room and another on the right, so the Aegis can jump between them instead of having to wander around the whole area trying to cleanse people.
+    <br><br>
+    The last relic is the Eye of Riven from Last Wish. This is introduced in the third room. The third and fourth room feature Taken tethers in the center of large groups of enemies. These tethers make all enemies near them immune to damage. These can only be destroyed by the Eye of Riven player walking up to them and hitting their grenade button. Though technically not a required mechanic, clearing tethers is required if you want to live, so the Eye of Riven shouldn't slack off.
+    <br><br>
+    As you can probably tell, this encounter is hectic. The general setup is this: two players (without relics) go one side, one player and the Darkness beam go the other. The Aegis and Eye of Riven bounce between left and right getting rid of tethers and Pervading Darkness. Left and Right teams clear enemies until they reach a set of Glyphkeepers. Kill them, remember their common symbol, and repeat until you reach the door. Remember the Darkness beam may need to move around to find which side they can see. Enter the symbols at the door to continue. After clearing all four rooms, store the three relics to beat the encounter.
+    <br><br>
+    Loadouts should be all in on clearing enemies, because there are a <i>lot</i> of them. Movement abilities can also be useful in the later rooms, as the room layouts get pretty tricky. Good luck!
+</p>
+</div>
+<div id="comments-section" 
+     class="page-fade opacity-0 translate-y-4 transition-all duration-700 
+            flex flex-col text-white bg-white/10 backdrop-blur-md rounded-xl 
+            w-[95%] mx-auto mt-10 p-6 relative">
+
+    <div class="flex justify-between items-center mb-4">
+        <h2 class="text-3xl font-bold">Comments</h2>
+
+        <!-- Button to open modal -->
+        <button id="open-comment-modal"
+            class="bg-red-700 hover:bg-red-800 transition text-white font-semibold 
+                   py-2 px-4 rounded">
+            Add Comment
+        </button>
+    </div>
+
+    <!-- Where comments will appear -->
+    <div id="comments-list" class="space-y-4"></div>
+</div>
+
+
+
+
+
+
+
+        <script>
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.remove('opacity-0', 'translate-y-6');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+<footer class="flex px-10 pt-24 mt-auto w-full h-48 bg-gradient-to-b from-transparent from-0% to-slate-950 to-40% columns-2 justify-between text-white items-center">
+    <div>
+Bryce Bishop, 2026<br><a href="mailto:bbishop2@ashland.edu"><u>bbishop2@ashland.edu</u></a><br>Ashland University
+</div>
+<div class="flex gap-4"><a href="www.linkedin.com/in/bryce-bishop-82443829a"><img src="homepagepics/linkedin.png" class="h-10 w-10"></a><a href="https://profile.indeed.com/p/56bc7rm"><img src="homepagepics/indeed.png" class="h-10 w-auto"></a></div>
+</footer>
+<!-- COMMENT MODAL -->
+<div id="comment-modal" 
+     class="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center 
+            hidden z-50">
+
+    <div class="bg-slate-900 text-white p-6 rounded-xl w-96 space-y-4">
+
+        <h3 class="text-2xl font-bold">Add a Comment</h3>
+
+        <input id="username" placeholder="Name (optional)"
+            class="w-full p-2 rounded bg-white/20 text-white placeholder-gray-300 outline-none" />
+
+        <textarea id="comment" placeholder="Write a comment..."
+            class="w-full p-2 rounded bg-white/20 text-white placeholder-gray-300 outline-none h-24"></textarea>
+
+        <div class="flex justify-end gap-3">
+            <button id="close-comment-modal"
+                class="py-2 px-4 rounded bg-gray-600 hover:bg-gray-700">
+                Cancel
+            </button>
+
+            <button id="submit-comment"
+                class="py-2 px-4 rounded bg-red-700 hover:bg-red-800">
+                Post
+            </button>
+        </div>
+    </div>
+</div>
+<script>
+// Automatically detect page name
+const path = window.location.pathname;
+const fileName = path.substring(path.lastIndexOf('/') + 1);
+const PAGE_ID = fileName.replace(".html", "");
+
+const AVATARS = [
+    "vowpics/ascendantplane.png",
+    "vowpics/blackgarden.png",
+    "vowpics/blackheart.png",
+    "vowpics/blank.png",
+    "vowpics/commune.png",
+    "vowpics/darkness.png",
+    "vowpics/drink.png",
+    "vowpics/earth.png",
+    "vowpics/enter.png",
+    "vowpics/fleet.png",
+    "vowpics/give.png",
+    "vowpics/grief.png",
+    "vowpics/guardian.png",
+    "vowpics/hive.png",
+    "vowpics/kill.png",
+    "vowpics/knowledge.png",
+    "vowpics/light.png",
+    "vowpics/love.png",
+    "vowpics/pyramid.png",
+    "vowpics/savathun.png",
+    "vowpics/scorn.png",
+    "vowpics/stop.png",
+    "vowpics/tower.png",
+    "vowpics/traveler.png",
+    "vowpics/witness.png",
+    "vowpics/worm.png",
+    "vowpics/worship.png"
+];
+
+
+// Modal controls
+const modal = document.getElementById("comment-modal");
+document.getElementById("open-comment-modal").onclick = () => modal.classList.remove("hidden");
+document.getElementById("close-comment-modal").onclick = () => modal.classList.add("hidden");
+
+// Load comments
+async function loadComments() {
+    const res = await fetch(`http://localhost:3000/comments?page_id=${PAGE_ID}`);
+    const comments = await res.json();
+
+    const list = document.getElementById("comments-list");
+    list.innerHTML = "";
+
+    comments.forEach(c => {
+        const div = document.createElement("div");
+        div.className = "p-3 bg-white/10 rounded";
+   const avatar = getRandomAvatar();
+
+div.innerHTML = `
+    <div class="flex items-center gap-3">
+        <img src="${avatar}" 
+             class="w-16 h-16">
+
+        <div>
+            <div class="font-semibold">${c.username || "Anonymous"}</div>
+            <div>${c.content}</div>
+            <div class="text-xs text-gray-300 mt-1">${c.created_at}</div>
+        </div>
+    </div>
+`;
+        list.appendChild(div);
+    });
+}
+
+function getRandomAvatar() {
+    const index = Math.floor(Math.random() * AVATARS.length);
+    return AVATARS[index];
+}
+
+//test because thingy is broken
+document.getElementById("submit-comment").onclick = async () => {
+    const username = document.getElementById("username").value;
+    const content = document.getElementById("comment").value;
+
+    if (!content.trim()) return;
+
+    try {
+        const res = await fetch("http://localhost:3000/comments", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+                page_id: PAGE_ID,
+                username,
+                content
+            })
+        });
+
+        console.log("POST status:", res.status);
+        const data = await res.json();
+        console.log("POST response:", data);
+
+    } catch (err) {
+        console.error("POST error:", err);
+    }
+
+    document.getElementById("comment").value = "";
+    modal.classList.add("hidden");
+
+    loadComments();
+};
+
+
+
+
+
+// Post comment
+document.getElementById("submit-comment").onclick = async () => {
+    const username = document.getElementById("username").value;
+    const content = document.getElementById("comment").value;
+
+    if (!content.trim()) return;
+
+    await fetch("http://localhost:3000/comments", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+            page_id: PAGE_ID,
+            username,
+            content
+        })
+    });
+
+    // Reset + close modal
+    document.getElementById("comment").value = "";
+    modal.classList.add("hidden");
+
+    loadComments();
+};
+
+// Load comments on page load
+loadComments();
+</script>
+</body>
+
+</html>

@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en" class="font-sans overscroll-none">
+    <script>
+    window.addEventListener('load', () => {
+        document.querySelectorAll('.page-fade').forEach(el => {
+            el.classList.remove('opacity-0', 'translate-y-4');
+        });
+    });
+</script>
+
+<link href="./dist/output.css" rel="stylesheet">
+<head>
+    <link
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+  rel="stylesheet"
+/>
+<link rel="icon" type="image/png" href="homepagepics/logo.png">
+    <title>Kabr's Raid Journal</title>
+    <meta charset="utf-8">
+</head>
+
+<body style="background-image: url('edgepics/background.png')"
+    class="bg-cover bg-center bg-fixed min-h-screen flex flex-col">
+    
+    <header class="fixed top-0 left-0 w-full h-20 bg-gradient-to-br from-red-800 to-red-950">
+       <nav class="flex items-center h-20 w-auto text-white">
+            <div class="flex flex-1 items-center h-20 w-19">
+                <a href="index.html">
+                     <div class="flex items-center justify-center h-12 w-12 rounded-full bg-gradient-to-br from-slate-700 to-slate-900 ml-4">
+                        <img class="h-auto w-auto " src="homepagepics/logo.png" alt="Website Logo">
+                    </div>
+                </a>
+            </div>
+            <div class="flex-1 flex justify-center">
+                <a href="index.html" class=" text-3xl font-semibold">Kabr's Raid Journal
+                </a>
+            </div>
+            <a class="flex flex-1"></a>
+       </nav> 
+    
+    </header>
+
+ <div id="data" class="page-fade opacity-0 translate-y-4 transition-all duration-700 flex flex-col text-white bg-white/10 backdrop-blur-md rounded-xl w-[95%] h-5/6 mx-auto mt-32 p-10">
+<div id="name" class="w-full flex justify-center text-4xl font-bold">The Witness</div>
+<img src="edgepics/witness.avif" class="w-3/5 h-auto m-8 self-center">
+<p class="text-3xl font-semibold my-4">Room Layout:</p>
+<p>The Witness rises above a small, V-shaped arena. The two prongs of the V extend outward, and between them lies a platform of light just in front of the Witness.</p>
+<p class="text-3xl font-semibold my-4">Mechanics:</p>
+<p>Begin by designating two players on your team as runners, one for the left side and one for the right. Split up the rest of the players evenly on the left and the right side as enemy clearers. Move closer to the Witness to start the fight.
+    <br><br>
+    All players that are on enemy clearing duty should stay more towards the center of the room, as all enemies will spawn down at the ends of the V. Take special care to watch out for the Subjugators that spawn, as these can be very deadly to the runner trying to work in that area.
+    <br><br>
+    Runners will be breaking the six buttons on The Witness's chest to start the damage phase. This is done by getting the Glyphkeeper buff, earned by destroying the Witness's hands.
+    <br><br>
+    The Witness has three types of hands that can spawn in:</p>
+    <div class="flex flex-row gap-8 w-full justify-around my-8">
+    
+    <div class="flex flex-col items-center text-center">
+        <img src="edgepics/tophand" class="w-52 h-auto mb-4">
+        <p>Top Hand (Circle)</p>
+    </div>
+
+    <div class="flex flex-col items-center text-center">
+        <img src="edgepics/bottomhand" class="w-52 h-auto mb-4">
+        <p>Bottom Hand (Triangle)</p>
+    </div>
+    <div class="flex flex-col items-center text-center">
+        <img src="edgepics/sidehand" class="w-52 h-auto mb-4">
+        <p>Side Hand (Square)</p>
+    </div>
+    
+    </div>
+<p>Each hand has a specific type of attack in the shape referenced above. The triangle and circle attacks make a matching shape on the ground, where as the square hand does a large sideways attack. Standing in a hand's attack for a short time will give the player the Resonance buff matching the shape. While standing in a hand's attack, you can shoot the bracelet on the attacking hand. This will reveal the color of that hand's bracelet.</p>
+<div class="flex flex-col items-center text-center">
+        <img src="edgepics/circle" class="w-52 h-auto mb-4">
+        <p>Circle</p>
+    </div>
+
+    <div class="flex flex-col items-center text-center">
+        <img src="edgepics/triangle" class="w-52 h-auto mb-4">
+        <p>Triangle</p>
+    </div>
+    <div class="flex flex-col items-center text-center">
+        <img src="edgepics/square" class="w-52 h-auto mb-4">
+        <p>Square</p>
+    </div>
+    <p>To destroy a hand, a player must break a bracelet to find its color, get the matching Resonance to the color of the bracelet, and break the bracelet again to destroy the hand. Here is an example run:
+        <br><br>
+        A runner sees a hand, coming down from above, attacking. This hand attacks in a triangle shape, so they go stand in the triangle spot on the ground. They jump in, shoot the bracelet, and quickly get out to ensure they don't get the Resonance buff. The runner then checks the color of the bracelet; in this example, imagine it is yellow. Yellow is the color for circle, so the runner then goes and stands in a circle attack until they get the Spherical Resonance buff. They take this buff back to the same hand and shoot the bracelet while standing in its attack to kill the hand and get Glyphbreaker.
+        <br><br>
+        Runners must think fast when shooting hands, as if they stand in a hand's attack for too long when trying to break its bracelet they will get its buff. This can overwrite the buff you currently have and stop you from breaking the bracelet. Also remember that any player, runner or enemy clearer, can only have three stacks of Resonance at a time. To clear Resonance, a runner with Glyphbreaker can destroy a button to cause a burst of light on the floating platform in the middle, clearing the Resonance of any players standing on it. Runners should clear their Resonance after each round for safety's sake, and can also call out to the enemy clearing team that they are about to cleanse if any other players want to get rid of Resonance.
+        <br><br>
+        After a random button is broken, The Witness will "test" the fireteam. This will cause many darkness shards to appear in the air in front of The Witness. The team must destroy all shards <b>but</b> the ones that make the shape matching the <b>type</b> of hand that was last destroyed. Using the diagrams below as a guide, shoot the grayed out shards and keep the colored ones.</p>
+        <div class="flex flex-col items-center text-center">
+        <img src="edgepics/circletest.png" class="w-52 h-auto mb-4">
+        <p>Circle (bottom-up hand)</p>
+    </div>
+
+    <div class="flex flex-col items-center text-center">
+        <img src="edgepics/triangletest.png" class="w-52 h-auto mb-4">
+        <p>Triangle (top-down hand)</p>
+    </div>
+    <div class="flex flex-col items-center text-center">
+        <img src="edgepics/squaretest.png" class="w-52 h-auto mb-4">
+        <p>Square (sideways hand)</p>
+    </div>
+    <p>After destroying the correct shape, The Witness will charge up a ground slam attack. This attack will kill any players still touching the floor. The Witness will draw all of its hands back as it charges up; watch for its eyes to flash or listen for a ding noise so signal when to jump. Avoid this attack and continue breaking buttons.
+        <br><br>
+        Once a runner gets the last Glyphbreaker, the team should gather on the center plate and the runner can shoot the button. This will make the plate raise into the air, and mkae a large hole appear in The Witness's chest, beginning damage. The Witness has powerful attacks that cover whole sections of the plate, making them very hard to dodge. The Witness's attacks can be predicted to make survival far easier. It isn't important if The Witness is attacking on the left or the right, just see if it is attacking the front part of the plate or the rear. You can tell this by seeing which of its hands it decides to use. If it attacks the back, move forward, and vice versa. Have one player call out where the team should move rather than having everyone worry about it, this may hurt one player's damage but will help out the rest of the players. The Witness will attack twice back-to-back, always attacking either the front or the back, then the opposite side. After these two attacks The Witness might charge up a ground pound like it did earlier; you can tell it is preparing this because it will raise up many of its hands at once. It will take some time to understand the movements, but it becomes quite easy to predict in time.
+        <br><br>
+        Continue damaging The Witness until it stops attacking you for a second, and begins to bring back one of its hands. This signifies the end of the damage phase, and all players should jump off before The Witness slams the plate with its hand. Once damage ends, the previous mechanics begin again. The Witness's final stand is straightforward, you have a certain amount of time to continue damaging the boss before your team wipes, so make sure you leave some ammo for the end. Once it runs out of health, the encounter is over.
+        <br><br>
+        The Witness is one of the hardest boss encounters due to its high health and annoying attacks during damage. Running Solar Resist mods on your armor will reduce the damage done by The Witness's attacks, potentially helping players survive. Precision weapons are best to damage The Witness, such as Linear Fusion Rifles or Machine Guns. Good luck!
+    </p>
+</div>
+<div id="comments-section" 
+     class="page-fade opacity-0 translate-y-4 transition-all duration-700 
+            flex flex-col text-white bg-white/10 backdrop-blur-md rounded-xl 
+            w-[95%] mx-auto mt-10 p-6 relative">
+
+    <div class="flex justify-between items-center mb-4">
+        <h2 class="text-3xl font-bold">Comments</h2>
+
+        <!-- Button to open modal -->
+        <button id="open-comment-modal"
+            class="bg-red-700 hover:bg-red-800 transition text-white font-semibold 
+                   py-2 px-4 rounded">
+            Add Comment
+        </button>
+    </div>
+
+    <!-- Where comments will appear -->
+    <div id="comments-list" class="space-y-4"></div>
+</div>
+
+
+
+
+
+
+
+        <script>
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.remove('opacity-0', 'translate-y-6');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+<footer class="flex px-10 pt-24 mt-auto w-full h-48 bg-gradient-to-b from-transparent from-0% to-slate-950 to-40% columns-2 justify-between text-white items-center">
+    <div>
+Bryce Bishop, 2026<br><a href="mailto:bbishop2@ashland.edu"><u>bbishop2@ashland.edu</u></a><br>Ashland University
+</div>
+<div class="flex gap-4"><a href="www.linkedin.com/in/bryce-bishop-82443829a"><img src="homepagepics/linkedin.png" class="h-10 w-10"></a><a href="https://profile.indeed.com/p/56bc7rm"><img src="homepagepics/indeed.png" class="h-10 w-auto"></a></div>
+</footer>
+<!-- COMMENT MODAL -->
+<div id="comment-modal" 
+     class="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center 
+            hidden z-50">
+
+    <div class="bg-slate-900 text-white p-6 rounded-xl w-96 space-y-4">
+
+        <h3 class="text-2xl font-bold">Add a Comment</h3>
+
+        <input id="username" placeholder="Name (optional)"
+            class="w-full p-2 rounded bg-white/20 text-white placeholder-gray-300 outline-none" />
+
+        <textarea id="comment" placeholder="Write a comment..."
+            class="w-full p-2 rounded bg-white/20 text-white placeholder-gray-300 outline-none h-24"></textarea>
+
+        <div class="flex justify-end gap-3">
+            <button id="close-comment-modal"
+                class="py-2 px-4 rounded bg-gray-600 hover:bg-gray-700">
+                Cancel
+            </button>
+
+            <button id="submit-comment"
+                class="py-2 px-4 rounded bg-red-700 hover:bg-red-800">
+                Post
+            </button>
+        </div>
+    </div>
+</div>
+<script>
+// Automatically detect page name
+const path = window.location.pathname;
+const fileName = path.substring(path.lastIndexOf('/') + 1);
+const PAGE_ID = fileName.replace(".html", "");
+
+const AVATARS = [
+    "vowpics/ascendantplane.png",
+    "vowpics/blackgarden.png",
+    "vowpics/blackheart.png",
+    "vowpics/blank.png",
+    "vowpics/commune.png",
+    "vowpics/darkness.png",
+    "vowpics/drink.png",
+    "vowpics/earth.png",
+    "vowpics/enter.png",
+    "vowpics/fleet.png",
+    "vowpics/give.png",
+    "vowpics/grief.png",
+    "vowpics/guardian.png",
+    "vowpics/hive.png",
+    "vowpics/kill.png",
+    "vowpics/knowledge.png",
+    "vowpics/light.png",
+    "vowpics/love.png",
+    "vowpics/pyramid.png",
+    "vowpics/savathun.png",
+    "vowpics/scorn.png",
+    "vowpics/stop.png",
+    "vowpics/tower.png",
+    "vowpics/traveler.png",
+    "vowpics/witness.png",
+    "vowpics/worm.png",
+    "vowpics/worship.png"
+];
+
+
+// Modal controls
+const modal = document.getElementById("comment-modal");
+document.getElementById("open-comment-modal").onclick = () => modal.classList.remove("hidden");
+document.getElementById("close-comment-modal").onclick = () => modal.classList.add("hidden");
+
+// Load comments
+async function loadComments() {
+    const res = await fetch(`http://localhost:3000/comments?page_id=${PAGE_ID}`);
+    const comments = await res.json();
+
+    const list = document.getElementById("comments-list");
+    list.innerHTML = "";
+
+    comments.forEach(c => {
+        const div = document.createElement("div");
+        div.className = "p-3 bg-white/10 rounded";
+   const avatar = getRandomAvatar();
+
+div.innerHTML = `
+    <div class="flex items-center gap-3">
+        <img src="${avatar}" 
+             class="w-16 h-16">
+
+        <div>
+            <div class="font-semibold">${c.username || "Anonymous"}</div>
+            <div>${c.content}</div>
+            <div class="text-xs text-gray-300 mt-1">${c.created_at}</div>
+        </div>
+    </div>
+`;
+        list.appendChild(div);
+    });
+}
+
+function getRandomAvatar() {
+    const index = Math.floor(Math.random() * AVATARS.length);
+    return AVATARS[index];
+}
+
+//test because thingy is broken
+document.getElementById("submit-comment").onclick = async () => {
+    const username = document.getElementById("username").value;
+    const content = document.getElementById("comment").value;
+
+    if (!content.trim()) return;
+
+    try {
+        const res = await fetch("http://localhost:3000/comments", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+                page_id: PAGE_ID,
+                username,
+                content
+            })
+        });
+
+        console.log("POST status:", res.status);
+        const data = await res.json();
+        console.log("POST response:", data);
+
+    } catch (err) {
+        console.error("POST error:", err);
+    }
+
+    document.getElementById("comment").value = "";
+    modal.classList.add("hidden");
+
+    loadComments();
+};
+
+
+
+
+
+// Post comment
+document.getElementById("submit-comment").onclick = async () => {
+    const username = document.getElementById("username").value;
+    const content = document.getElementById("comment").value;
+
+    if (!content.trim()) return;
+
+    await fetch("http://localhost:3000/comments", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+            page_id: PAGE_ID,
+            username,
+            content
+        })
+    });
+
+    // Reset + close modal
+    document.getElementById("comment").value = "";
+    modal.classList.add("hidden");
+
+    loadComments();
+};
+
+// Load comments on page load
+loadComments();
+</script>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+

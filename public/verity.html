@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en" class="font-sans overscroll-none">
+    <script>
+    window.addEventListener('load', () => {
+        document.querySelectorAll('.page-fade').forEach(el => {
+            el.classList.remove('opacity-0', 'translate-y-4');
+        });
+    });
+</script>
+
+<link href="./dist/output.css" rel="stylesheet">
+<head>
+    <link
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+  rel="stylesheet"
+/>
+<link rel="icon" type="image/png" href="homepagepics/logo.png">
+    <title>Kabr's Raid Journal</title>
+    <meta charset="utf-8">
+</head>
+
+<body style="background-image: url('edgepics/background.png')"
+    class="bg-cover bg-center bg-fixed min-h-screen flex flex-col">
+    
+    <header class="fixed top-0 left-0 w-full h-20 bg-gradient-to-br from-red-800 to-red-950">
+       <nav class="flex items-center h-20 w-auto text-white">
+            <div class="flex flex-1 items-center h-20 w-19">
+                <a href="index.html">
+                     <div class="flex items-center justify-center h-12 w-12 rounded-full bg-gradient-to-br from-slate-700 to-slate-900 ml-4">
+                        <img class="h-auto w-auto " src="homepagepics/logo.png" alt="Website Logo">
+                    </div>
+                </a>
+            </div>
+            <div class="flex-1 flex justify-center">
+                <a href="index.html" class=" text-3xl font-semibold">Kabr's Raid Journal
+                </a>
+            </div>
+            <a class="flex flex-1"></a>
+       </nav> 
+    
+    </header>
+
+ <div id="data" class="page-fade opacity-0 translate-y-4 transition-all duration-700 flex flex-col text-white bg-white/10 backdrop-blur-md rounded-xl w-[95%] h-5/6 mx-auto mt-32 p-10">
+<div id="name" class="w-full flex justify-center text-4xl font-bold">Verity</div>
+<img src="edgepics/verity.jpg" class="w-3/5 h-auto m-8 self-center">
+<p class="text-3xl font-semibold my-4">Room Layout:</p>
+<p>This encounter takes place in a small, circular room. A statue of every member of the fireteam is arranged at the near side of the room, and three statues of random Guardians are positioned on the far side of the room.</p>
+<p class="text-3xl font-semibold my-4">Mechanics:</p>
+<p>Prepare for this encounter by ensuring every Guardian has unique-looking armor and a unique Ghost shell. Make sure every player can identify the which player is which statue. Interact with one of the statues to begin.
+    <br><br>
+    Verity is a very complicated encounter, so prepare for a lot of explanation. It often takes a couple of runs to understand how this encounter works. Let's first discuss the Splinter pickups.</p>
+    <img src="edgepics/veritysymbols.png" class="self-center w-auto h-96 my-4">
+    <p>2d Shape pickups, called Splinters, drop from Knights killed during mechanics. Picking up two Splinters will give you the corresponding 3d shape on the chart.
+        <br><br>
+        The encounter begins with players clearing enemies until three random players are teleported into their own rooms. These rooms are copies of the far half of the encounter room, but each player is all alone in their room, which we will call their "cell," like a prison. Each player that was teleported will also be assigned one of the three statues in the far side of the room. These statues show the same Guardians in the same spots in all versions of the room.
+        <br><br>
+        The objective for this encounter can be thought of as a prison break: the three players in their cells will pass Splinters between one another to make 3d shapes (keys) to open their cells. The three players that haven't been teleported will use Splinters to create the matching locks that the players will use to escape. Once a player is holding their key and the matching lock has been created, they can escape.
+        <br><br>
+        Players in the cells should first look at the three statues and find which one is their character. Their character will be holding a Splinter. This Splinter is the one that <b>IS NOT</b> a part of your lock. So, if my statue is holding a triangle, the key I need to make is made with a circle and a square, which is a cylinder.
+        <br><br>
+        Now that you know what key you need, let's make them. Look at the back wall of your cell and you should see a shadow on the wall. This shadow will rotate through the Splinters you can currently get in your cell. Imagine these as the tools you currently have in your cell to make your key. The first step is to give each player all copies of the Splinter their statue is holding. So, let's say your <b>statue</b> is holding a triangle, but you have a <b>square</b> and a <b>cricle</b> on your wall. To swap a Splinter with someone else, you must kill a Knight, pick up its Splinter, and give the Splinter to a statue. This will take the Splinter that you picked up out of your room and send it to the other player's room. Imagine this like you pick up the triangle tool and hand it to another player, so now it is in their cell instead of yours. If you happen to pick up two Splinters at once, don't worry, you can give them to any statue to get rid of them without doing anything to the other player. This first phase of key-making ends when all players have two copies of the shape their statue is holding. You can tell you have two copies instead of one by looking at the back wall; if it just sits on your shape, then you have one copy, if it goes to your shape, does the switch animation, and goes back to your shape, you have two.
+        <br><br>
+        Once every player in a cell has two copies of their shape, they can now send a single copy of their shape to both other statues. You know the drill: kill a Knight, grab the shape, give it to someone else. This phase ends when all three players have the two shapes their statue isn't holding on the back wall. Now that you have the tools you need to make your key, kill both Knights and pick up both Splinters at once. When you get the call from the player outside saying your lock is made, walk through the mirror wall in your cell to return to the rest of your team.
+        <br><br>
+        Now that we know how to make our keys, lets talk about how to make the locks. The three players that didn't get teleported will still be in the main room. The three Guardian statues will be in the same place, but they won't be holding the Splinters that the ones in the cells are, instead, they will hold 3d shapes instead. Think of these 3d shapes as the two Splinters that are used to make them (refer to the above chart!) So, if there is a statue holding a cone, think of it as holding a triangle and a circle instead. The goal is to make these statues hold the other two Splinters that the ones in the cells aren't holding. The same Knights will be spawning in the main room as well, and killing them will drop a Splinter. To set the locks, you will trade the Splinters between the three statues. You pick up a Splinter and interact with a statue to tell that statue to trade the shape <b>away.</b> Do this to two statues to make them trade these two Splinters. If a statue has a sphere (two circles) and I interact with it while holding a circle, I tell the statue "Get ready to give one circle away." I can then go to another statue that needs a circle but wants to get rid of a square, and interact on that one while holding a square. This tells it "Swap your square with the other statue's circle." Repeat this process until all statues have the two Splinters that the same statue isn't holding in the cell. Here is an example:
+        <br><br>
+        Randy gets sent to a cell. He sees that his statue is holding a triangle. He calls this out to Ikora, who is still in the main room and will be making the locks. Ikora sees that Randy's statue is holding a tent, but she thinks of it as it holding both a square and a triangle. Since Randy's statue in the cell is holding a triangle, Ikora knows she needs to get rid of its triangle and give it a circle instead. She picks up a triangle and interacts with Randy's statue, getting it ready to trade the triangle away. Saladin's statue in the cells is holding a circle, and his one outside is holding a cylinder (a circle and a square). Ikora sees that Saladin's statue needs a triangle and wants to get rid of a circle, making it the perfect swap for Randy's statue. She grabs a circle and interacts with Saladin's statue, and the shapes swap.
+        <br><br>
+        Continue swapping Splinters until all statues in the main room are holding the locks the players need. Once a statue is done, call it out to that player inside the cell so they know they can leave when they are ready. Once all three players have escaped, you have completed one round of prison breaks.
+        <br><br>
+        <span class="italic text-lg">Wow, those are some crazy mechanics, right? I sure hope that isn't only half of the encounter...</span>
+        <br><br>
+        Part of the way through each prison break a pop-up in chat will say "The Witness notices your efforts," and all three players in a cell will begin to turn to stone. These players should try to communicate with one another to ensure they are standing in different spots in their cells, as once they turn to stone, their Ghosts will appear in the main room at the same spot they were standing. Two Ghosts right next to one another makes things confusing, so try to split up.
+        <br><br>
+        The players in the main room must now pick up a Ghost and return it to the statue of the player that owns it. Head to the six statues near the start of the room. The problem is that the statues are invisible for the people who are alive; only the dead can see them, and each dead player can only see one statue. Pick up one of the Ghosts, have the dead players spectate you, and head to the statues. Work with them to find out what statue needs what Ghost. Once a Ghost is returned to its owner, they will be revived.
+        <br><br>
+        After a full round of prison breaks are completed, the fake death mechanic will occur again, but this time all but one player will die. This one player will have a very short amount of time to start reviving people. Once a player is brought back, they should also pick up a Ghost to help. Communicate clearly to revive the whole team before the timer runs out to complete a phase. Complete three phases to beat the encounter. 
+    </p>
+</div>
+<div id="comments-section" 
+     class="page-fade opacity-0 translate-y-4 transition-all duration-700 
+            flex flex-col text-white bg-white/10 backdrop-blur-md rounded-xl 
+            w-[95%] mx-auto mt-10 p-6 relative">
+
+    <div class="flex justify-between items-center mb-4">
+        <h2 class="text-3xl font-bold">Comments</h2>
+
+        <!-- Button to open modal -->
+        <button id="open-comment-modal"
+            class="bg-red-700 hover:bg-red-800 transition text-white font-semibold 
+                   py-2 px-4 rounded">
+            Add Comment
+        </button>
+    </div>
+
+    <!-- Where comments will appear -->
+    <div id="comments-list" class="space-y-4"></div>
+</div>
+
+
+
+
+
+
+
+        <script>
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.remove('opacity-0', 'translate-y-6');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+<footer class="flex px-10 pt-24 mt-auto w-full h-48 bg-gradient-to-b from-transparent from-0% to-slate-950 to-40% columns-2 justify-between text-white items-center">
+    <div>
+Bryce Bishop, 2026<br><a href="mailto:bbishop2@ashland.edu"><u>bbishop2@ashland.edu</u></a><br>Ashland University
+</div>
+<div class="flex gap-4"><a href="www.linkedin.com/in/bryce-bishop-82443829a"><img src="homepagepics/linkedin.png" class="h-10 w-10"></a><a href="https://profile.indeed.com/p/56bc7rm"><img src="homepagepics/indeed.png" class="h-10 w-auto"></a></div>
+</footer>
+<!-- COMMENT MODAL -->
+<div id="comment-modal" 
+     class="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center 
+            hidden z-50">
+
+    <div class="bg-slate-900 text-white p-6 rounded-xl w-96 space-y-4">
+
+        <h3 class="text-2xl font-bold">Add a Comment</h3>
+
+        <input id="username" placeholder="Name (optional)"
+            class="w-full p-2 rounded bg-white/20 text-white placeholder-gray-300 outline-none" />
+
+        <textarea id="comment" placeholder="Write a comment..."
+            class="w-full p-2 rounded bg-white/20 text-white placeholder-gray-300 outline-none h-24"></textarea>
+
+        <div class="flex justify-end gap-3">
+            <button id="close-comment-modal"
+                class="py-2 px-4 rounded bg-gray-600 hover:bg-gray-700">
+                Cancel
+            </button>
+
+            <button id="submit-comment"
+                class="py-2 px-4 rounded bg-red-700 hover:bg-red-800">
+                Post
+            </button>
+        </div>
+    </div>
+</div>
+<script>
+// Automatically detect page name
+const path = window.location.pathname;
+const fileName = path.substring(path.lastIndexOf('/') + 1);
+const PAGE_ID = fileName.replace(".html", "");
+
+const AVATARS = [
+    "vowpics/ascendantplane.png",
+    "vowpics/blackgarden.png",
+    "vowpics/blackheart.png",
+    "vowpics/blank.png",
+    "vowpics/commune.png",
+    "vowpics/darkness.png",
+    "vowpics/drink.png",
+    "vowpics/earth.png",
+    "vowpics/enter.png",
+    "vowpics/fleet.png",
+    "vowpics/give.png",
+    "vowpics/grief.png",
+    "vowpics/guardian.png",
+    "vowpics/hive.png",
+    "vowpics/kill.png",
+    "vowpics/knowledge.png",
+    "vowpics/light.png",
+    "vowpics/love.png",
+    "vowpics/pyramid.png",
+    "vowpics/savathun.png",
+    "vowpics/scorn.png",
+    "vowpics/stop.png",
+    "vowpics/tower.png",
+    "vowpics/traveler.png",
+    "vowpics/witness.png",
+    "vowpics/worm.png",
+    "vowpics/worship.png"
+];
+
+
+// Modal controls
+const modal = document.getElementById("comment-modal");
+document.getElementById("open-comment-modal").onclick = () => modal.classList.remove("hidden");
+document.getElementById("close-comment-modal").onclick = () => modal.classList.add("hidden");
+
+// Load comments
+async function loadComments() {
+    const res = await fetch(`http://localhost:3000/comments?page_id=${PAGE_ID}`);
+    const comments = await res.json();
+
+    const list = document.getElementById("comments-list");
+    list.innerHTML = "";
+
+    comments.forEach(c => {
+        const div = document.createElement("div");
+        div.className = "p-3 bg-white/10 rounded";
+   const avatar = getRandomAvatar();
+
+div.innerHTML = `
+    <div class="flex items-center gap-3">
+        <img src="${avatar}" 
+             class="w-16 h-16">
+
+        <div>
+            <div class="font-semibold">${c.username || "Anonymous"}</div>
+            <div>${c.content}</div>
+            <div class="text-xs text-gray-300 mt-1">${c.created_at}</div>
+        </div>
+    </div>
+`;
+        list.appendChild(div);
+    });
+}
+
+function getRandomAvatar() {
+    const index = Math.floor(Math.random() * AVATARS.length);
+    return AVATARS[index];
+}
+
+//test because thingy is broken
+document.getElementById("submit-comment").onclick = async () => {
+    const username = document.getElementById("username").value;
+    const content = document.getElementById("comment").value;
+
+    if (!content.trim()) return;
+
+    try {
+        const res = await fetch("http://localhost:3000/comments", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+                page_id: PAGE_ID,
+                username,
+                content
+            })
+        });
+
+        console.log("POST status:", res.status);
+        const data = await res.json();
+        console.log("POST response:", data);
+
+    } catch (err) {
+        console.error("POST error:", err);
+    }
+
+    document.getElementById("comment").value = "";
+    modal.classList.add("hidden");
+
+    loadComments();
+};
+
+
+
+
+
+// Post comment
+document.getElementById("submit-comment").onclick = async () => {
+    const username = document.getElementById("username").value;
+    const content = document.getElementById("comment").value;
+
+    if (!content.trim()) return;
+
+    await fetch("http://localhost:3000/comments", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+            page_id: PAGE_ID,
+            username,
+            content
+        })
+    });
+
+    // Reset + close modal
+    document.getElementById("comment").value = "";
+    modal.classList.add("hidden");
+
+    loadComments();
+};
+
+// Load comments on page load
+loadComments();
+</script>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
